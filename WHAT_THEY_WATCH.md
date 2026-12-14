@@ -288,3 +288,23 @@ repo deadline of 30 Jun 2027, and the later notes show how three of the four iss
   costs and mapping client flows. The SEC said it did not intend to extend the deadlines.
 - **What to watch in 2027:** the final Basel treatment of cross-margining; how fast money funds move to collateral in
   lieu and later to agent clearing; the share of repo cleared by June; and whether the SEC grants any extension.
+
+### The public repo primers, read in full on 14 Dec 2026
+
+The three Liberty Street posts of 28-30 Sep 2026 and the Desk's Client Segments Framework of 1 Sep 2026 are the official
+version of the repo teaching in the dealers' primers. They are public, so the site can rebuild a point from them and
+link them.
+
+- **Three segments, three prices.** Money funds lend to dealers (the tri-party rate, the lowest); dealers trade with each
+  other (cleared, higher); dealers lend to hedge funds (the highest, about the 75th percentile of SOFR). The spread
+  between them is what dealers earn, and it widens at quarter-end. This is the missing view in the site's repo pages,
+  which show SOFR and the tri-party rate but not the segments or the spread (see the 1 Sep 2026 row above).
+- **Who is on each side.** Hedge funds are the biggest private cash borrowers ($3tn in late 2025); money funds the biggest
+  lenders ($3tn in Jan 2026). Hedge funds also lend about $1.3tn. Government money funds are over 80% of money fund assets.
+- **How much is cleared.** Money funds' cleared repo was near 40% in the first quarter of 2026; dealer-to-hedge-fund cleared
+  repo rose from 8% to 30% between 2021 and late 2025 and climbs at quarter-ends. This is the number to track towards the
+  30 Jun 2027 deadline, and it can be rebuilt from the OFR's data.
+- **What the Fed does.** Daily repo operations are the ceiling, daily reverse repo the floor; use of the Fed's repo since
+  the crisis came in three bursts (Sep 2019, Mar 2020, late 2025); the Fed's repo goes back to 1917.
+- **Stablecoin demand for bills (San Francisco Fed).** The issuers' Treasury holdings rose more than tenfold in five years
+  and could roughly double again; the effect is on short bills, not the long end where China is selling.
