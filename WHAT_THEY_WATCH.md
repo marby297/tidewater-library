@@ -84,3 +84,7 @@ Topics, dates and data that others track, each checked against what the site cov
 | The Fed's interest cost on reserves and the reverse repo facility, year by year | 4 Mar 2026 | No (see the 14 Jul row). | The Fed's financial statements | Low priority; a political theme |
 | Pre-positioned collateral and discount window use as a way to reduce reserve demand | 4 Mar 2026 | No. | The Fed's discount window data and rules | Watch for liquidity rule proposals |
 | The Fed's portfolio duration and the share of bills in it | 10 Feb 2026 | Partly: the Fed plan table shows purchases, not the portfolio's structure. | The Fed's H.4.1 and its holdings by maturity | To consider |
+| The Fed's start of reserve management purchases on 12 Dec 2025 at $40bn a month | 10 Dec 2025 | Yes: the Liquidity page; in the recap from 14 Dec 2026. | The New York Fed's purchase schedules | Built |
+| Round-the-clock redemption of tokenised cash and bank deposits, and the Fed's emergency liquidity | 9 Dec 2025 | No. | The BIS and Fed papers on run risk | Low priority; read with the tokenisation row |
+| A government shutdown's effect on tax processing and the cash balance | 29 Jan 2026 | No. | Treasury's daily statement during a shutdown | Watch if a funding deadline nears |
+| Weekly bond fund flows and banks' Treasury holdings | 22 Dec 2025 | No. | ICI data and the Fed's H.8 | Outside the repo scope |

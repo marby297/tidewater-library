@@ -152,3 +152,13 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   pressure is clear without adjectives.
 - **A first-use event is told as a sign.** The first big use of a facility since year-end is read as evidence that
   stigma is easing, and the caveat (no clearing) follows in the next clause.
+
+## From the notes of 9 Dec 2025 to 2 Feb 2026
+
+- **A surprise is stated as the point.** The title of the December note gives the Fed's start of purchases as a gift, and
+  the first paragraph explains why it was a surprise.
+- **A reprint with a new section is labelled as such.** The note says which earlier note it reproduces and what is new.
+- **A weekly note repeats its structure,** with fund flows, banks' holdings and foreign demand, each with a percentile
+  against the past six months. Percentiles give a comparison with no extra words.
+- **Each risk is tied to a date.** A government shutdown is connected to tax season and to what it would do to the cash
+  balance, rather than being left as a vague risk.

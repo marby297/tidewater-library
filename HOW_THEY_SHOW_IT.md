@@ -116,3 +116,8 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 - **A balance sheet before and after, by category,** for the Fed itself: size, duration, share of bills and mix of
   liabilities, compared with the period before the financial crisis. A table of one picture.
 - **Facility use as a spike chart,** with the cause (settlement dates) annotated.
+
+## From the notes of 9 Dec 2025 to 2 Feb 2026
+
+- **Flows ranked against the past six months,** each figure shown with its percentile.
+- **A rates table by quarter end for each money market rate through 2027,** repeated on the first page of each deck.
