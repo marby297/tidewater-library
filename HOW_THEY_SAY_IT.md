@@ -134,3 +134,12 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   already abundant, then draws one conclusion: the ample range is narrow.
 - **A planned watch is announced.** The note names the release it will look at next week and what a larger revision
   would mean, so the reader knows what to look for.
+
+## From the notes of 10 to 27 Mar 2026
+
+- **An upper bound next to the central estimate.** The effect of clearing on SOFR is given as a small mechanical figure
+  and a larger "conservative" ceiling, with the reasons the ceiling is likely to fade.
+- **Close reading of an official's phrase.** A note works out what "after April" must mean for the next purchase
+  calendar and says the Fed chooses such words carefully.
+- **Explaining a divergence by incentives.** Different policy pricing is traced to different mandates, not to
+  differing views of the data.

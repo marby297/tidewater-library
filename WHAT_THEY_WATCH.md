@@ -78,3 +78,6 @@ Topics, dates and data that others track, each checked against what the site cov
 | The width of the "ample" range: how little reserves move between abundant and scarce | 1 Apr 2026 | No. | The Fed's H.4.1 and the New York Fed's rates | To consider with the reserves-to-assets row |
 | The FOMC's plan for meetings without a rate decision from 2027 | 30 Oct 2026 | No: the site shows the meeting dates, not the structure. | The Fed's announcement and the 2027 calendar | Check the 2027 calendar when published |
 | Money fund seven-day yields and holdings mix by fund (repo, Treasury, agency) | 1 Nov 2026 | Yes: the site holds the monthly filings by fund. | The funds' own reports and SEC filings | Covered |
+| The amount of repo that would move into clearing, and its margin cost | 23 Mar 2026 | No (see the clearing rows). | The OFR's repo segment data | To consider with the clearing row: about $2.8tn and at most about $55bn of extra margin |
+| Fed bill purchases and the April tax-date drain on reserves | 27 Mar 2026 | Partly: the Fed plan table and reserves chart. | The Fed's purchase calendar | Covered in part |
+| Direct payments to households funded by tariff receipts as a bill supply risk | 10 Mar 2026 | No. | Treasury's financing estimates | Low priority |

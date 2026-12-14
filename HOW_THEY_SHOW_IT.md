@@ -105,3 +105,8 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 
 - **A reserves forecast with last autumn's level marked as a reference line,** so a reader sees at once whether
   the path is above or below the level where pressure appeared.
+
+## From the notes of 10 to 27 Mar 2026
+
+- **Repo split by segment,** cleared and not cleared, to show how much would move and which part is directly in scope.
+- **Week-on-week yield changes by country for each maturity,** for a cross-market comparison on one chart.
