@@ -4,6 +4,8 @@
   intake FILE...   for each new PDF: duplicate check against notes/, page count, date and the first lines of text
   check            every PDF under notes/ has a row in INDEX.md; index_short.md is up to date
   short            rewrite index_short.md from INDEX.md (one line per note: date | desk | tags | file | topic)
+  lint             house-rule checks on the summaries, threads with a stale date, broken file references
+  grep PATTERN     search the PDFs' text on demand (nothing is stored); prints at most 40 matching lines
 
 Needs pdftotext and pdfinfo (poppler). Nothing here touches the network.
 """
@@ -74,6 +76,87 @@ def check():
     print("index_short.md lines:", have, "| expected:", want, "(run `short` if they differ)")
 
 
+MD = ["BRIEF.md", "CLAUDE.md", "GLOSSARY.md", "QUESTIONS.md", "SITE_IDEAS.md", "DECISIONS.md", "HOW_THEY_SAY_IT.md",
+      "HOW_THEY_SHOW_IT.md", "WHAT_THEY_WATCH.md"]
+MONTHS = "January|February|March|April|June|July|August|September|October|November|December"   # May is both long and short form
+SHORT = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+
+
+def lint():
+    files = [f for f in MD if os.path.exists(os.path.join(ROOT, f))]
+    tdir = os.path.join(ROOT, "threads")
+    files += [os.path.join("threads", f) for f in sorted(os.listdir(tdir))] if os.path.isdir(tdir) else []
+    names = []
+    nf = os.path.join(ROOT, "tools", "names.txt")           # optional, never committed: one name per line
+    if os.path.exists(nf):
+        names = [l.strip() for l in open(nf, encoding="utf-8") if l.strip()]
+    bad = 0
+    for f in files:
+        for n, line in enumerate(open(os.path.join(ROOT, f), encoding="utf-8").read().split("\n"), 1):
+            text = re.sub(r'"[^"]*"', '""', line)            # a quoted title or term is not the author's own voice
+            probs = []
+            if re.search(r"\b(we|our|ours|us)\b", text) and "`" not in text[:2]:
+                probs.append("first person")
+            if re.search(r"(?<![A-Za-z'])I (?!\w*\.)\b(?:am|was|will|think|have)\b", text):
+                probs.append("first person (I)")
+            if re.search(r"\b\d{1,2} (?:%s) 20\d\d\b" % MONTHS, text) or re.search(r"\b(?:%s) \d{1,2}, 20\d\d" % MONTHS, text) \
+                    or re.search(r"\b20\d\d-\d\d-\d\d\b", text):
+                probs.append("date format (use 1 Dec 2026)")
+            if "\u201c" in text or "\u201d" in text:
+                probs.append("curly quotes (a quotation?)")
+            for nm in names:
+                if nm.lower() in text.lower():
+                    probs.append("a name from tools/names.txt")
+            for pr in probs:
+                bad += 1
+                print(f"{f}:{n}: {pr}: {line[:90]}")
+    # stale threads
+    notes = rows()
+    def parse(d):
+        m = re.match(r"(\d{1,2}) (\w{3}) (20\d\d)", d.strip())
+        return (int(m.group(3)), SHORT.get(m.group(2), 0), int(m.group(1))) if m else None
+    for f in files:
+        if not f.startswith("threads"):
+            continue
+        t = open(os.path.join(ROOT, f), encoding="utf-8").read()
+        m1 = re.search(r"Draws on index tags: (.*?)\.", t, re.S)
+        m2 = re.search(r"Current as of (\d{1,2} \w{3} 20\d\d)", t)
+        if not (m1 and m2):
+            continue
+        tags = [x.strip().lower() for x in re.split(r",|\n", m1.group(1).replace("Also", ",")) if x.strip()]
+        asof = parse(m2.group(1))
+        newest = max((parse(c[0]) for c in notes if any(tg in c[5].lower() for tg in tags) and parse(c[0])), default=None)
+        if newest and asof and newest > asof:
+            bad += 1
+            print(f"{f}: stale: current as of {m2.group(1)} but a note with its tags is dated {newest[2]}/{newest[1]}/{newest[0]}")
+    # broken references
+    for f in files:
+        for ref in re.findall(r"`((?:threads|notes|tools)/[^`\s]+)`", open(os.path.join(ROOT, f), encoding="utf-8").read()):
+            ref = ref.split(" ")[0]
+            if "YYYY" in ref:
+                continue
+            if not os.path.exists(os.path.join(ROOT, ref)):
+                bad += 1
+                print(f"{f}: broken reference: {ref}")
+    print("lint:", "clean" if not bad else f"{bad} findings")
+
+
+def grep(pattern):
+    import tempfile
+    rx = re.compile(pattern, re.I)
+    shown = 0
+    for p in library_pdfs():
+        txt = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True, text=True).stdout
+        for line in txt.splitlines():
+            if rx.search(line):
+                print(os.path.basename(p)[:50], "|", re.sub(r"\s+", " ", line).strip()[:160])
+                shown += 1
+                if shown >= 40:
+                    print("... stopped at 40 lines: narrow the pattern")
+                    return
+    print("matches:", shown)
+
+
 if __name__ == "__main__":
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
-    {"intake": lambda: intake(args), "check": check, "short": short}.get(cmd, lambda: print(__doc__))()
+    {"intake": lambda: intake(args), "check": check, "short": short, "lint": lint, "grep": lambda: grep(args[0])}.get(cmd, lambda: print(__doc__))()

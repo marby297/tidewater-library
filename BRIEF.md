@@ -43,6 +43,12 @@ for detail. Do not read the PDFs; read this, then `index_short.md`, then the thr
 9. **Treasury cash into repo:** the advisory committee studied it in May 2026; the dealers expect a facility by the May 2027
    refunding with small caps ($25-50bn). Customs-duty refunds (May to July 2026) moved the Treasury's cash balance.
 
+## Other files
+
+- `QUESTIONS.md` short answers to likely questions; `GLOSSARY.md` terms in plain English; `DECISIONS.md` the owner's calls;
+  `SITE_IDEAS.md` a ranked backlog for the site (13 ideas, provisional ranking); `tools/library.py` checks and on-demand search.
+- Own skills: `.claude/skills/library-intake` and `library-lookup`.
+
 ## Threads and primers
 
 Read a thread only when the question needs it. Each one lists the index tags it draws on and is dated.
@@ -74,7 +80,8 @@ Notes tagged `offscope` (outside the repo core), `reprint` and `superseded` are 
 
 ## Open decisions for the owner
 
-- Whether to build the three primary dealer items and the quarterly leverage table for the site (proposals only).
+- Whether to build anything in `SITE_IDEAS.md` (the leverage table, reserves-to-assets and the cleared share rank highest). Nothing is built.
+- A stronger-model pass is recommended for the voice cheat sheet and a review of this brief, `QUESTIONS.md` and `SITE_IDEAS.md`.
 - The Weekly compass series is missing for mid-July to October 2026 and for 16 Nov; nothing is filed before Oct 2020 except
   one 2021 note and the 2024 primer. Earlier SLR notes ("Why we think it helps") and other primers would be wanted.
 - The Tidewater environment now allows three extra hosts (two New York Fed blogs and the San Francisco Fed).

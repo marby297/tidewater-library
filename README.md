@@ -26,7 +26,7 @@ information and ideas and speech").
 
 ## Where to start
 
-`BRIEF.md` (the story and the state of play), then `index_short.md`, then `threads/` and the working files. `CLAUDE.md`
+`BRIEF.md` (the story and the state of play), then `QUESTIONS.md`, `GLOSSARY.md` and `index_short.md`, then `threads/` and the working files. `CLAUDE.md`
 holds the working rules and the checklist for adding a note; `tools/library.py` does the routine checks.
 
 ## Adding a note
