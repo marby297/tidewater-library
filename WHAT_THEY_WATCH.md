@@ -81,3 +81,6 @@ Topics, dates and data that others track, each checked against what the site cov
 | The amount of repo that would move into clearing, and its margin cost | 23 Mar 2026 | No (see the clearing rows). | The OFR's repo segment data | To consider with the clearing row: about $2.8tn and at most about $55bn of extra margin |
 | Fed bill purchases and the April tax-date drain on reserves | 27 Mar 2026 | Partly: the Fed plan table and reserves chart. | The Fed's purchase calendar | Covered in part |
 | Direct payments to households funded by tariff receipts as a bill supply risk | 10 Mar 2026 | No. | Treasury's financing estimates | Low priority |
+| The Fed's interest cost on reserves and the reverse repo facility, year by year | 4 Mar 2026 | No (see the 14 Jul row). | The Fed's financial statements | Low priority; a political theme |
+| Pre-positioned collateral and discount window use as a way to reduce reserve demand | 4 Mar 2026 | No. | The Fed's discount window data and rules | Watch for liquidity rule proposals |
+| The Fed's portfolio duration and the share of bills in it | 10 Feb 2026 | Partly: the Fed plan table shows purchases, not the portfolio's structure. | The Fed's H.4.1 and its holdings by maturity | To consider |

@@ -143,3 +143,12 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   calendar and says the Fed chooses such words carefully.
 - **Explaining a divergence by incentives.** Different policy pricing is traced to different mandates, not to
   differing views of the data.
+
+## From the notes of 3 Feb to 4 Mar 2026
+
+- **A note lists its options from blunt to realistic and ranks them.** The reserve demand note walks through tools from
+  pricing to regulation and says plainly which is least likely and which is most plausible.
+- **The cost angle is stated as numbers once.** The interest the Fed pays banks is given by year, so the political
+  pressure is clear without adjectives.
+- **A first-use event is told as a sign.** The first big use of a facility since year-end is read as evidence that
+  stigma is easing, and the caveat (no clearing) follows in the next clause.

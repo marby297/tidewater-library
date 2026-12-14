@@ -110,3 +110,9 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 
 - **Repo split by segment,** cleared and not cleared, to show how much would move and which part is directly in scope.
 - **Week-on-week yield changes by country for each maturity,** for a cross-market comparison on one chart.
+
+## From the notes of 3 Feb to 4 Mar 2026
+
+- **A balance sheet before and after, by category,** for the Fed itself: size, duration, share of bills and mix of
+  liabilities, compared with the period before the financial crisis. A table of one picture.
+- **Facility use as a spike chart,** with the cause (settlement dates) annotated.
