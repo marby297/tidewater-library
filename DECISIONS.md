@@ -2,6 +2,11 @@
 
 The owner's calls, with dates, so a later session does not ask again. Newest first. All dated 14 Dec 2026 unless shown.
 
+- **Guardrail hook added** at the owner's word: `.claude/hooks/guard.py`, wired in `.claude/settings.json`, with a self-test
+  beside it. It refuses any send to a branch other than `main`, a forced one, a commit message that names a model, and a
+  pull request.
+- **Keep the three extra hosts** in the Tidewater environment (two New York Fed blogs, the San Francisco Fed): the owner
+  uses those sites. Do not suggest removing them.
 - **Stronger-model pass done** (the owner chose it "because this is important"). `VOICE.md` written; `BRIEF.md`, `QUESTIONS.md`
   and `SITE_IDEAS.md` reviewed against the note text and the site's official data; `SITE_IDEAS.md` re-ranked.
 - **Keep the 2020 and 2021 PDFs** that carry an internal-restriction label, as received.
@@ -26,8 +31,6 @@ The owner's calls, with dates, so a later session does not ask again. Newest fir
 
 ## Open
 - Whether to build the site proposals (`SITE_IDEAS.md`). Nothing has been acted on.
-- Whether to add a guardrail hook in this repo (refuse a push to any branch but `main` and any commit message with a model
-  name). Needs the owner's approval.
 
 ## Working rules adopted on 14 Dec 2026 (the session's own, not the owner's calls; the owner can overrule)
 - **Coverage is checked by reading the site's pages, not by keyword search.** The first coverage table understated the site

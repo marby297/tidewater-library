@@ -22,6 +22,8 @@ the PDFs unless the owner asks; the summaries are the point.
 
 - Some early PDFs (Oct and Nov 2020, Jan 2021) carry an internal-restriction label. The owner said on 14 Dec 2026 to keep them.
 
+A hook (`.claude/hooks/guard.py`) enforces the branch, commit-message and pull-request rules. Do not work around it.
+
 ## Two habits learned the hard way
 
 - Before writing that the site does not cover a topic, read the map at the top of `WHAT_THEY_WATCH.md` and the page itself.

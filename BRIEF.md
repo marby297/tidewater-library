@@ -100,8 +100,6 @@ search. An earlier keyword check understated the site; the list below replaces i
   go-live, reserves against bank assets, and the leverage table.
 - The Weekly compass series is missing for mid-July to October 2026 and for 16 Nov; nothing is filed between Nov 2020
   and Jan 2025 except one 2021 note and the 2024 primer. Earlier leverage-ratio notes and other primers would be wanted.
-- The Tidewater environment still allows three extra hosts (two New York Fed blogs and the San Francisco Fed).
-- Whether to add a guardrail hook in this repo (see `DECISIONS.md`).
 
 ## Habits worth keeping
 
