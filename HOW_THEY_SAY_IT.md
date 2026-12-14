@@ -124,3 +124,13 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   result in the overnight rate, carries the argument with no jargon.
 - **A policy mechanism is described as a decision tree:** who asked whom to study what, what it would earn, and what the
   indirect effect would be. Direct and indirect effects are kept apart.
+
+## From the notes of 1 to 30 Apr 2026
+
+- **A tiny number is made vivid by a comparison.** A quarter-end standing repo take-up of about a million dollars is set
+  against tens of billions weeks earlier and described as looking like a test, with a light weather image for the whole
+  quarter. Use sparingly; the size does the work.
+- **Two facts that seem to disagree are held together.** The note says the market reads as both close to scarce and
+  already abundant, then draws one conclusion: the ample range is narrow.
+- **A planned watch is announced.** The note names the release it will look at next week and what a larger revision
+  would mean, so the reader knows what to look for.

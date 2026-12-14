@@ -100,3 +100,8 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
   last year's points in different colours. It shows the demand curve moving without a single formula.
 - **Dealer positions in Treasury futures, in risk terms, over time,** to show the dealers taking over the short side.
 - **A table of the cash balance Treasury needs for one week of outflows against its stated target,** by date.
+
+## From the notes of 1 to 30 Apr 2026
+
+- **A reserves forecast with last autumn's level marked as a reference line,** so a reader sees at once whether
+  the path is above or below the level where pressure appeared.
