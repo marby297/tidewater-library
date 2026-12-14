@@ -162,3 +162,10 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   against the past six months. Percentiles give a comparison with no extra words.
 - **Each risk is tied to a date.** A government shutdown is connected to tax season and to what it would do to the cash
   balance, rather than being left as a vague risk.
+
+## From the notes of 26 Nov to 3 Dec 2025
+
+- **A rule note says what is in it, what changed from the proposal, and what it means,** in that order, with the one
+  point that surprised the market named first.
+- **A client's objection is raised and answered.** The leverage rule had not been binding, the note concedes, then explains why
+  capacity matters anyway.

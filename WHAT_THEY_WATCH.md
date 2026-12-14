@@ -88,3 +88,25 @@ Topics, dates and data that others track, each checked against what the site cov
 | Round-the-clock redemption of tokenised cash and bank deposits, and the Fed's emergency liquidity | 9 Dec 2025 | No. | The BIS and Fed papers on run risk | Low priority; read with the tokenisation row |
 | A government shutdown's effect on tax processing and the cash balance | 29 Jan 2026 | No. | Treasury's daily statement during a shutdown | Watch if a funding deadline nears |
 | Weekly bond fund flows and banks' Treasury holdings | 22 Dec 2025 | No. | ICI data and the Fed's H.8 | Outside the repo scope |
+
+## The supplementary leverage ratio (SLR): a thread the owner marked very important (14 Dec 2026)
+
+The dealers treat the leverage rule as the main reason repo has been calm in 2026. The site's pages and engine do not
+mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order:
+
+- **25 Nov 2025: the final rule.** The agencies set each large bank's extra leverage buffer at half its systemic
+  surcharge, in place of a flat 2%, and cap the buffer for its depository subsidiaries at 1%. All Treasuries stay in
+  the measure. It takes effect in April 2026, with early adoption allowed from January 2026. The regulators put the
+  new room for broker-dealers at over $2tn, and the minimum long-term debt and loss-absorbing requirements fall.
+- **Dec 2025:** the dealers expected balance sheets to scale back up after year-end and swap spreads to widen.
+- **Q1 2026:** early adopters added about $1tn of leverage exposure at six banks (22 Apr); about $1.7tn across the
+  large banks in the first half (3 Sep); close to $2tn by September, with about $4tn of room still unused (30 Nov).
+- **Effects the notes link to it:** more Treasury and repo intermediation at the banks; hedge funds' cash-futures
+  basis trades shrinking and moving to dealers; less hedge fund demand for repo; repo calm at lower reserve levels, so a
+  flatter reserve demand curve; and money fund cash recycled through dealers falling.
+- **What the dealers say to watch:** the rule no longer binds in 2027; the remaining uncertainty is year-end behaviour,
+  the GSIB score rule and liquidity rules that cut banks' demand for reserves.
+
+For the site: a quarterly table of each large bank's leverage exposure and unused room, from the banks' own public
+filings, and a line on the Funding pressure page. Rebuild every number from the banks' filings before the site says
+it.

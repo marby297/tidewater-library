@@ -121,3 +121,9 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 
 - **Flows ranked against the past six months,** each figure shown with its percentile.
 - **A rates table by quarter end for each money market rate through 2027,** repeated on the first page of each deck.
+
+## From the notes of 26 Nov to 3 Dec 2025
+
+- **Capital ratios by bank over several years,** to show excess capital that was built ahead of a feared rule and can now
+  be released.
+- **Rule features in a before-and-after table:** the buffer, the cap, the date, the effect on debt minimums.
