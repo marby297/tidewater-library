@@ -94,6 +94,13 @@ Topics, dates and data that others track, each checked against what the site cov
 The dealers treat the leverage rule as the main reason repo has been calm in 2026. The site's pages and engine do not
 mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order:
 
+- **Background (20 Feb 2025 note).** The leverage ratio counts all assets without risk weights, so low-risk assets such as
+  Treasuries and reserves use as much room as risky ones. A 2018 proposal to fix this was never adopted; the 2020-21
+  temporary exemption of Treasuries and reserves expired on 31 Mar 2021. By end-2024 the leverage ratio was already the
+  tighter limit for three of the largest banks, and the large banks' leverage room to the 5% limit was about $3.7tn on
+  paper. Officials said in early 2025 that relief was a priority. The dealers' base case was a lower buffer, worth
+  about $6tn of room (about $3tn if banks also paid out capital); the alternative, excluding Treasuries or reserves, was
+  not the base case. They expected wider 7-year swap spreads and more Treasury intermediation.
 - **25 Nov 2025: the final rule.** The agencies set each large bank's extra leverage buffer at half its systemic
   surcharge, in place of a flat 2%, and cap the buffer for its depository subsidiaries at 1%. All Treasuries stay in
   the measure. It takes effect in April 2026, with early adoption allowed from January 2026. The regulators put the
@@ -117,3 +124,4 @@ it.
 | Repo haircuts: share with no haircut and the market practices group's stance | 13 Mar 2025 | No (see the 25 Nov 2026 row). | The OFR's repo data and the group's publications | To consider; the Fed staff note of Nov 2026 followed |
 | The Home Loan Banks' deposit accounts and fed funds volumes | 13 Mar 2025 | No. | The FHLBs' financial reports; the New York Fed's fed funds data | Low priority |
 | Earlier debt-limit episodes (2021, 2025) as seen by the dealers | 18 Mar 2025 | Built on the Tidewater branch (the debt-limit note holds both episodes). | Treasury's statement | Covered on the branch |
+| How fast the Fed shortens its Treasury portfolio towards the maturity mix of outstanding debt | 27 Feb 2025 | Partly (see the 10 Feb 2026 row): purchases are shown, the portfolio's maturity is not. | The Fed's H.4.1 and its portfolio data | To consider |
