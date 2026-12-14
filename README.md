@@ -17,11 +17,17 @@ information and ideas and speech").
 ## Layout
 
 - `notes/YYYY/YYYY-MM-DD_source_desk_topic.pdf`: the notes as received.
+- `BRIEF.md`, `index_short.md`, `threads/`, `tools/library.py`: the quick way in (see below).
 - `INDEX.md`: one row per note: date, source, topic, tags, a one-line summary, and what it led to. Its second part
   lists public research and the desk's own notes that bear on repo: the link and a summary, with no file kept.
 - `HOW_THEY_SAY_IT.md`: phrasing and structure worth learning from, for the recap's voice.
 - `HOW_THEY_SHOW_IT.md`: which charts and tables carry which point, as ideas for the site's pages.
 - `WHAT_THEY_WATCH.md`: topics, dates and data others track, each checked against what the site covers.
+
+## Where to start
+
+`BRIEF.md` (the story and the state of play), then `index_short.md`, then `threads/` and the working files. `CLAUDE.md`
+holds the working rules and the checklist for adding a note; `tools/library.py` does the routine checks.
 
 ## Adding a note
 
