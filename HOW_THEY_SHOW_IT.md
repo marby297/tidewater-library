@@ -80,3 +80,16 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 - **A deck opens on a one-page outlook:** rates table, a quoted line from the economists, and a few headline bullets.
 - **A timeline of rules with their dates** (the new capital rules, the GSIB proposal, the clearing mandate) to place
   each event against the funding calendar.
+
+## From the notes of 1 Jun to 13 Jul 2026
+
+- **Treasury's cash balance against its stated target,** day by day over a month, with the quarter-end date marked,
+  to show an overshoot at a glance.
+- **Refunds paid against refunds accepted,** as a running total and a table by stage, when a one-off flow reshapes the
+  cash balance.
+- **The reserve demand curve with an arrow for the kind of shift,** a schematic that separates a downward from a
+  leftward move.
+- **A table of changes in bank balance sheets by group of bank,** with one line each for the top four, other large
+  banks, medium, small and foreign banks, as in the later quarterly notes.
+- **Two financing costs on one axis:** Treasury repo and equity financing, to show a gap opening between related
+  markets.

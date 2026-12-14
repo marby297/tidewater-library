@@ -59,3 +59,9 @@ Topics, dates and data that others track, each checked against what the site cov
 | Flow of funds: who is buying Treasuries, bills and agencies | 16 Sep 2026 | No. | The Fed's Z.1 release | Outside the repo scope; to consider |
 | Banks' securities holdings, repo and deposits by quarter | 10 Sep 2026 | No. | The banks' Y-9C filings | To consider with the leverage row |
 | Tokenised repo collateral platforms and tokenised money funds | 20 Jul 2026 | No. | The platform's public statistics | Low priority; read the public pages first |
+| Refunds of customs duties and their effect on Treasury's cash and bill issuance | 25 Jun 2026 | No mention of tariffs, customs or refunds found in the site's pages or engine on 14 Dec 2026. | Treasury's daily statement (customs refunds are a line) and court filings on the refund process | To consider if refunds continue; check whether they still matter |
+| Who sets the Fed's purchase amounts, and the directive's wording ("when appropriate") | 5 Jun 2026 | No. | The Fed's implementation notes and directive | Watch the Reading row |
+| How the Desk reads soft funding: a shift in the demand curve against a change in underlying bank demand | 13 Jul 2026 | No. | The New York Fed's speeches | To consider as a line on the Liquidity page |
+| Whether purchases could be cut to zero, and the possibility of restarting runoff | 5 Jun 2026 | Partly: the Fed plan table shows reinvestment and purchases; the options are not discussed. | The Fed's monthly purchase calendar | Covered in part |
+| Equity financing costs against Treasury repo | 23 Jun 2026 | No. | Prime broker data are not public | Out of scope |
+| The first-quarter bank balance sheet expansion at the largest banks | 1 Jun 2026 | No (see the row of 10 Sep). | The banks' Y-9C filings | To consider with the leverage row |

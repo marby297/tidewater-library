@@ -96,3 +96,20 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
 - **A deck states its reasons as short bullets, three to a slide,** and repeats the heading when the point continues.
 - **A broad thematic report starts with a framework of three buckets and a headline size,** then narrows to the part
   that matters to the audience.
+
+## From the notes of 1 Jun to 13 Jul 2026
+
+- **"We were right and wrong."** A note says its forecast was right on direction and far off on timing and size, then
+  gives the actual figures. The reader keeps trust because the miss is quantified.
+- **A rule for reading a decision: who decides, on paper and in practice.** The notes on the Fed's purchases separate the
+  formal authority of the Desk from the likely role of the chair, and then explain what each would mean.
+- **A single word in an official text can matter.** A note points to a two-word qualifier added to the Fed's
+  directive and says what it settles. Direct and small, and the recap could do the same with Treasury's wording.
+- **The historical scar as an argument.** The case against a scarce reserves regime cites the day in 2019 when the
+  rate jumped by hundreds of basis points. One event carries the argument and it is stated plainly.
+- **A distinction made visual in words:** a shift of the demand curve downward is not the same as a shift to the left.
+  Naming the type of shift tells the reader what the officials would infer.
+- **A pipeline described stage by stage.** The tariff refund process is told as a funnel: claims accepted, paid out,
+  in progress, and the stage not yet resolved, each with its amount. A flow the reader cannot see becomes countable.
+- **Cumulative, not daily.** One note says explicitly that bill supply bites through the sum of weeks and not through
+  the settlement days, which shifts where the author expects the pressure to land.
