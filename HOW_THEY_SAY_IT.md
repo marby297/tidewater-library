@@ -31,3 +31,28 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
 - **Officials state the order of preference.** Two Reserve Bank presidents set out what the Fed should reach for
   first in a stressed Treasury market: lending before purchases. A view given as an order is easy to report
   without overstating it.
+
+## From the notes of 6 Nov to 10 Dec 2026
+
+- **A weekly note opens with four short items, always in the same order.** Settlements, bill auctions, the Treasury's
+  cash and reserves, then the market view. Each opens with its subject, then a sentence of fact and a sentence of
+  consequence. The reader learns the shape once and then skims. The recap's week-ahead could keep one order.
+- **The author says when the forecast missed.** A cash management bill came in smaller than expected, and the next
+  note says so in one clause and moves on. Owning a small miss makes the next call easier to trust.
+- **A precondition, named.** The view that bill purchases restart is tied to one observable event, the return of
+  standing repo use, so the reader knows what would change the call. The recap's "to watch" could name the trigger
+  for a view in the same way.
+- **The objection is asked aloud, then answered.** One note raises the most obvious counter-argument as a question,
+  concedes what is true in it, and then shows why the conclusion survives. The same note ends on a one-sentence
+  bottom line.
+- **A past episode as a template, with its limits.** The 2025 experience is used to argue for caution now, with the
+  hedge that other factors were at work. This is how the desk's own debt-limit note already treats 2019.
+- **A baseline, then the range around it.** The date the limit binds and the date it runs out of room come with the
+  assumption they rest on, which way each assumption would push the date, and which single event decides the range.
+- **Pressure is dated and sized.** "Firmer" is followed by where overnight rates should print against the Fed's
+  administered rate, and on which days.
+- **Hedging by phrase, not by adverb.** A view the author would not be surprised by is said that way, and a view the
+  author is sure of is said plainly. There is no pile of qualifiers.
+- **A strategy note ends on a short list of positions by theme.** Duration, curve, inflation, money markets, swap
+  spreads and volatility each get one or two lines, so a reader can check a view in ten seconds.
+- **A long outlook opens with seven bullets, each a full claim.** A reader who stops there still has the argument.
