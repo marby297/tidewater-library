@@ -7,7 +7,8 @@ the PDFs unless the owner asks; the summaries are the point.
 ## Rules (from the owner)
 
 - Private. Nothing in `notes/` or in the working files is copied into the Tidewater or Reservoir repos, the sites, the
-  recap or an alert. A point learned here is rebuilt from an official public source, in the desk's own words, before
+  recap or an alert. One exception, from the owner on 14 Dec 2026: Tidewater may take voice (`VOICE.md`) and ideas as a
+  read-only review step, never numbers it cannot verify and rebuild itself, never text. A point learned here is rebuilt from an official public source, in the desk's own words, before
   the site says it.
 - Working files summarise in own words and never quote. Third person, plain English. Dates as "1 Dec 2026".
 - No personal names in any file (analysts, officials, the owner). Say "the chair", "the Desk's manager". Public URLs may
