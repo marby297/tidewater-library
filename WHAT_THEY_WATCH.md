@@ -98,6 +98,8 @@ mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order
   surcharge, in place of a flat 2%, and cap the buffer for its depository subsidiaries at 1%. All Treasuries stay in
   the measure. It takes effect in April 2026, with early adoption allowed from January 2026. The regulators put the
   new room for broker-dealers at over $2tn, and the minimum long-term debt and loss-absorbing requirements fall.
+- **13 Mar 2025:** already expected to ease balance sheet limits in repo, alongside mandatory clearing, with attention
+  shifting to margin.
 - **Dec 2025:** the dealers expected balance sheets to scale back up after year-end and swap spreads to widen.
 - **Q1 2026:** early adopters added about $1tn of leverage exposure at six banks (22 Apr); about $1.7tn across the
   large banks in the first half (3 Sep); close to $2tn by September, with about $4tn of room still unused (30 Nov).
@@ -112,3 +114,6 @@ filings, and a line on the Funding pressure page. Rebuild every number from the 
 it.
 | Ideas to strengthen the standing repo facility: term funding, a lower rate, central clearing | 17 Nov 2025 | Partly: the facility's use is on the repo market page; the proposals are not followed. | The Fed's statements and the New York Fed's notices | Covered in part (see the standing repo rows) |
 | Foreign banks borrowing in repo to earn the rate on reserves | 17 Nov 2025 | No. | The Fed's H.8 and H.4.1 | Low priority |
+| Repo haircuts: share with no haircut and the market practices group's stance | 13 Mar 2025 | No (see the 25 Nov 2026 row). | The OFR's repo data and the group's publications | To consider; the Fed staff note of Nov 2026 followed |
+| The Home Loan Banks' deposit accounts and fed funds volumes | 13 Mar 2025 | No. | The FHLBs' financial reports; the New York Fed's fed funds data | Low priority |
+| Earlier debt-limit episodes (2021, 2025) as seen by the dealers | 18 Mar 2025 | Built on the Tidewater branch (the debt-limit note holds both episodes). | Treasury's statement | Covered on the branch |

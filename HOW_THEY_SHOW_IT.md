@@ -127,3 +127,8 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 - **Capital ratios by bank over several years,** to show excess capital that was built ahead of a feared rule and can now
   be released.
 - **Rule features in a before-and-after table:** the buffer, the cap, the date, the effect on debt minimums.
+
+## From the earlier notes (Jan 2021, Mar 2025, Nov 2025)
+
+- **Share of repo trades by haircut size,** including negative haircuts, from regulators' data.
+- **A cash balance path under two debt-limit timings,** drawn together.

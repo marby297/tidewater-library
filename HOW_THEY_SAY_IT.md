@@ -169,3 +169,11 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   point that surprised the market named first.
 - **A client's objection is raised and answered.** The leverage rule had not been binding, the note concedes, then explains why
   capacity matters anyway.
+
+## From the earlier notes (Jan 2021, Mar 2025, Nov 2025) and 7 Dec 2026
+
+- **Two scenarios, each with a dated cash target.** The 2021 note lays out a quick and a slow resolution, with the
+  amount of bill supply each would need, so the reader sees how timing changes the size.
+- **Extract notes say so.** A republished or edited extract names the longer note it came from and its date.
+- **A bold claim is tested against the data in the same sentence.** The 2025 runoff note says officials saw "signs" of
+  tightness, then lists the measures that show none.
