@@ -110,3 +110,5 @@ mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order
 For the site: a quarterly table of each large bank's leverage exposure and unused room, from the banks' own public
 filings, and a line on the Funding pressure page. Rebuild every number from the banks' filings before the site says
 it.
+| Ideas to strengthen the standing repo facility: term funding, a lower rate, central clearing | 17 Nov 2025 | Partly: the facility's use is on the repo market page; the proposals are not followed. | The Fed's statements and the New York Fed's notices | Covered in part (see the standing repo rows) |
+| Foreign banks borrowing in repo to earn the rate on reserves | 17 Nov 2025 | No. | The Fed's H.8 and H.4.1 | Low priority |
