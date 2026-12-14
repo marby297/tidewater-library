@@ -10,6 +10,7 @@ Needs pdftotext and pdfinfo (poppler). Nothing here touches the network.
 import hashlib, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP = re.compile(r"\b(offscope|reprint)\b")
 DATE = re.compile(r"\b(\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d)\b")
 
 
@@ -51,12 +52,16 @@ def rows():
 
 
 def short():
-    out = ["# Short index", "", "One line per filed note, newest first. Detail is in `INDEX.md` (grep the file name).", "",
+    keep = [c for c in rows() if not SKIP.search(c[5])]
+    out = ["# Short index", "",
+           "One line per filed note, newest first. Detail is in `INDEX.md` (grep the file name). Left out to save tokens: "
+           f"{len(rows()) - len(keep)} notes tagged offscope (outside the repo core) or reprint (a repeat of another note);",
+           "find them with `grep -E 'offscope|reprint' INDEX.md`. Notes tagged superseded are listed: a later note replaced their forecasts.", "",
            "date | desk | tags | file | topic", "---|---|---|---|---"]
-    for c in rows():
+    for c in keep:
         out.append(" | ".join([c[0], c[2], c[5], os.path.basename(c[3].strip("`")), c[4]]))
     open(os.path.join(ROOT, "index_short.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
-    print("index_short.md:", len(rows()), "notes")
+    print("index_short.md:", len(keep), "of", len(rows()), "notes")
 
 
 def check():
@@ -64,7 +69,9 @@ def check():
     bad = [os.path.relpath(p, ROOT) for p in library_pdfs() if os.path.basename(p) not in idx]
     print("PDFs:", len(library_pdfs()), "| not in INDEX.md:", bad or "none")
     cur = open(os.path.join(ROOT, "index_short.md"), encoding="utf-8").read() if os.path.exists(os.path.join(ROOT, "index_short.md")) else ""
-    print("index_short.md lines:", cur.count("\n") - 6, "| rows in INDEX.md:", len(rows()), "(run `short` if they differ)")
+    want = len([c for c in rows() if not SKIP.search(c[5])])
+    have = len([l for l in cur.split("\n") if re.match(r"\d{1,2} \w{3} 20\d\d \|", l)])
+    print("index_short.md lines:", have, "| expected:", want, "(run `short` if they differ)")
 
 
 if __name__ == "__main__":

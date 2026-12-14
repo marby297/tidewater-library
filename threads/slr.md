@@ -37,3 +37,20 @@ mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order
 For the site: a quarterly table of each large bank's leverage exposure and unused room, from the banks' own public
 filings, and a line on the Funding pressure page. Rebuild every number from the banks' filings before the site says
 it.
+
+## Hedge fund leverage and the basis (folded in from a proposed thread)
+
+The leverage rule matters for repo mostly through who does the borrowing.
+- **Jan 2024 primer:** the cash-futures basis trade (long the bond, short the future, financed in repo) unwound in 2019-20 and
+  was crowded again by late 2023.
+- **30 Jan 2025:** hedge fund long Treasury positions up 44% in a year to nearly $1tn above the 2019 peak, repo borrowing above
+  that peak; unlike 2019, reserves are abundant and sponsored repo widened dealer capacity.
+- **17 Sep and 3 Sep 2026:** leveraged funds' net futures shorts fell about $70bn in July and August and about $400bn over the
+  year; dealers took the short side; sponsored repo and SOFR volumes fell to the year's lows in August; the larger buyback
+  may have sped this up by shrinking relative value trades.
+- **8 Oct 2026:** part of the change in futures positions is the cheapest-to-deliver bond lengthening; the long basis is
+  negative carry, so it is shrinking; less basis means less repo demand and a more benign funding backdrop.
+- **23 Oct 2026:** hedge fund leverage used to recycle cash into money funds; its decline helps explain stalled inflows.
+- Public: the New York Fed's Sep 2026 posts put hedge fund repo borrowing at $3tn in late 2025, with cleared dealer-to-hedge
+  fund repo rising to 30%.
+

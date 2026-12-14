@@ -45,11 +45,22 @@ for detail. Do not read the PDFs; read this, then `index_short.md`, then the thr
 
 ## Threads and primers
 
+Read a thread only when the question needs it. Each one lists the index tags it draws on and is dated.
+
 | File | What it holds |
 |---|---|
-| `threads/slr.md` | The leverage ratio from 2020 to the final rule and its effects; proposed site items |
-| `threads/primary-dealers.md` | Primary dealers and sponsored repo; what the site shows; three proposals |
-| `threads/primers.md` | What the 2024 short-rate primer, the 6 Oct 2026 clearing primer and the public repo series teach |
+| `threads/reserves-and-fed-balance-sheet.md` | Fed purchases, reserve demand, the framework review and the standing repo facility |
+| `threads/treasury-cash-and-bill-supply.md` | Cash balance, bill supply, the refunding, buybacks, tariff refunds, the repo facility idea |
+| `threads/debt-limit-2027.md` | The dealers' and the desk's views, and 2021 and 2025 |
+| `threads/money-funds-deposits-and-bill-demand.md` | The 2026 inflow stall, the deposit yield gap and bill cheapening |
+| `threads/clearing-mandate-and-repo-structure.md` | The 30 Jun 2027 deadline, repo segments, sponsored repo, haircuts and the primary dealers |
+| `threads/slr.md` | The leverage ratio from 2020 to the final rule, plus hedge fund leverage and the basis. The owner called this very important |
+| `threads/year-end-and-gsib-score.md` | The GSIB score, the final rule of 10 Dec 2026 and year-end |
+| `threads/calls-and-outcomes.md` | The dealers' calls against what happened: right on the regime, soft on Fed timing |
+| `threads/primers.md` | What the primers teach (2024 short-rate primer, 6 Oct 2026 clearing primer, public repo series). The owner said primers are important |
+
+Notes tagged `offscope` (outside the repo core), `reprint` and `superseded` are marked in `INDEX.md`; the first two are left out of
+`index_short.md`.
 
 ## What the site covers and does not (14 Dec 2026)
 

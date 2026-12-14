@@ -26,11 +26,13 @@ the PDFs unless the owner asks; the summaries are the point.
 2. Read the front page and the body without disclaimers (`pdftotext -layout`). Be selective: decks and tables are mostly
    numbers; the prose and the first page carry the point.
 3. Copy the PDF to `notes/YYYY/YYYY-MM-DD_barclays_desk_topic.pdf` (create the year folder if needed).
-4. Add a row to `INDEX.md` (newest first). Add tags. Add `primer` or `SLR` or `primary dealers` where they apply: the owner
-   marked primers, the leverage ratio and the primary dealers as important.
+4. Add a row to `INDEX.md` (newest first). Add tags. Add `primer` or `SLR` where they apply: the owner
+   marked primers and the leverage ratio as important. Tag a note `offscope` if it is outside the repo core (foreign demand,
+   macro, crypto), `reprint` if it repeats another note, `superseded` if a later note replaced its forecasts.
 5. Add what it teaches to `HOW_THEY_SAY_IT.md`, `HOW_THEY_SHOW_IT.md` and the table in `WHAT_THEY_WATCH.md` (check the site's
-   coverage by searching the Tidewater engine; say "no mention found" only after searching). Extend a thread in `threads/`
-   if the note belongs to one.
+   coverage by searching the Tidewater engine; say "no mention found" only after searching). Extend the threads in `threads/`
+   that the note belongs to (each lists the tags it draws on) and add a row to `threads/calls-and-outcomes.md` when a note
+   makes a dated call or settles an old one.
 6. `python3 -I tools/library.py short` then `check`; commit; `git push origin main`.
 7. Update `BRIEF.md` only when the story, the coverage list or the open decisions change.
 

@@ -102,8 +102,9 @@ Topics, dates and data that others track, each checked against what the site cov
 
 ## Threads
 
-Longer threads live in `threads/` so a session reads them only when needed:
+Longer threads live in `threads/`; `BRIEF.md` lists all nine with one line each. The ones most tied to the table above:
 
-- `threads/slr.md`: the supplementary leverage ratio, from 2020 to the final rule and its effects. High priority for the site.
-- `threads/primary-dealers.md`: the primary dealers and sponsored repo, and what the site shows today.
-- `threads/primers.md`: what the primers teach (the 2024 short-rate primer, the 6 Oct 2026 clearing primer, the public repo series), with the site-coverage map.
+- `threads/slr.md`: the leverage ratio and hedge fund leverage. High priority for the site.
+- `threads/clearing-mandate-and-repo-structure.md`: the clearing deadline, repo segments and the primary dealers.
+- `threads/reserves-and-fed-balance-sheet.md` and `threads/treasury-cash-and-bill-supply.md`: the two themes behind the recap's Fed and Treasury rows.
+- `threads/primers.md`: what the primers teach, with a site-coverage map.
