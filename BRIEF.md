@@ -54,7 +54,7 @@ Reviewed on 14 Dec 2026: the headline figures were checked against the note text
 - `QUESTIONS.md` short answers to likely questions; `GLOSSARY.md` terms in plain English; `DECISIONS.md` the owner's calls;
   `SITE_IDEAS.md` a ranked backlog for the site; `VOICE.md` the one-page writing and charts sheet;
   `tools/library.py` checks and on-demand search.
-- Own skills: `.claude/skills/library-intake` and `library-lookup`.
+- Own skills: `.claude/skills/library-intake`, `library-lookup` and `library-voice-review` (checks the owner's weekly wording against `VOICE.md`).
 
 ## Threads and primers
 

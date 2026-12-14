@@ -35,7 +35,7 @@ A hook (`.claude/hooks/guard.py`) enforces the branch, commit-message and pull-r
 ## Adding a note
 
 Use the `library-intake` skill (`.claude/skills/library-intake/SKILL.md`): duplicate check, index row and tags, working files,
-threads, then `short`, `check`, `lint`, commit and push. To answer questions use `library-lookup`.
+threads, then `short`, `check`, `lint`, commit and push. To answer questions use `library-lookup`. To review or tighten weekly wording use `library-voice-review`.
 
 ## Files
 
