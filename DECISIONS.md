@@ -3,8 +3,9 @@
 The owner's calls, with dates, so a later session does not ask again. Newest first. All dated 14 Dec 2026 unless shown.
 
 - **What Tidewater may take from the library (14 Dec 2026):** voice (`VOICE.md`) and ideas (`SITE_IDEAS.md`, the threads' reasoning)
-  as a read-only review step before each edition, run from the Tidewater session. No numbers unless Tidewater can verify and
-  rebuild them from an official source itself. No text from notes or the working files. Not wired into the automated run.
+  as a read-only review step before each edition. The owner wants it automatic (14 Dec 2026): built and
+  recommended by the Tidewater session, since library sessions change nothing in Tidewater. No numbers unless Tidewater can
+  verify and rebuild them from an official source itself. No text from notes or the working files.
 - **Nothing is done to Tidewater from a library session.** No changes to its repos, environment, site or runner. Anything
   wanted there is sent as a message to the original Tidewater session, which then makes its own recommendation to the owner.
 - **Guardrail hook added** at the owner's word: `.claude/hooks/guard.py`, wired in `.claude/settings.json`, with a self-test
