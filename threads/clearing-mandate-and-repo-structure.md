@@ -36,12 +36,14 @@ lend to hedge funds and use the Fed's standing repo.
 - **30 Oct 2026 (public staff note):** dealers' balance sheets grow by about 21 cents per dollar of Treasuries issued.
 
 ## What the site shows and does not
-Shows: sponsored repo pages (by fund and dealer), the primary dealers card from the New York Fed's weekly statistics (repo,
-reverse repo, net position, fails), awards to dealers at auctions. Does not show: the three segments and their spread, the
-cleared share of repo, dealers' share of money fund counterparties, tri-party against delivery-versus-payment, weekly
-bill and coupon inventory, haircuts.
+Checked against the site's pages on 14 Dec 2026. Shows: rates and volumes for tri-party, GCF and DVP; GCF less tri-party in
+the funding gauge; DTCC sponsored volumes; money funds' repo cleared at FICC; the sponsored repo pages by fund, dealer and
+sponsor (dealers' share of money fund repo is the site's core); the primary dealers card (repo, reverse repo, net position,
+fails); awards to dealers at auctions. Does not show: uncleared bilateral repo and so the cleared share of the whole market,
+the mandate's dates, DVP less tri-party as a spread, primary dealers' bill and coupon split, haircuts.
 
 ## Proposals (not acted on)
-(1) a line for the dealers' share of money fund repo counterparties from the filings the site holds; (2) bill and coupon
-inventory from the weekly statistics; (3) a standing line on the cleared share of repo towards the deadline; (4) the three
-segments and their spread when the data allow. Rebuild every number from the official source first.
+(1) uncleared bilateral repo and the cleared share of the whole market towards the deadline; (2) DVP less tri-party as one
+line, on data the site already reads; (3) primary dealers' bill and coupon split from the weekly statistics. Ranked in
+`SITE_IDEAS.md`. Rebuild every number from the official source first. Dealers' share of money fund repo is already the
+site's core and is not a proposal.

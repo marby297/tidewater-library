@@ -29,8 +29,8 @@ took nearly all of the Jul-Aug supply by selling repo (17 Sep). See `money-funds
   (26 Aug) and may have cut hedge fund demand for repo (3 Sep).
 - A SOFR-linked floating rate note: explored again (29 Jan); the advisory committee backed it in Nov; possibly mid-2027.
 - The 7-year note moves to quarterly new issues from March 2027 (4 Nov).
-- Treasury cash into repo: studied from May 2026 (7 May, 23 Jul); dealers expect a facility by the May 2027 refunding with
-  caps of $25-50bn at first; public sources put returns near zero to two basis points under ample reserves (5 Nov speech).
+- Treasury cash into repo: studied from May 2026 (7 May, 23 Jul); dealers think a programme could run by the
+  May 2027 refunding (23 Jul) or mid-2027 (5 Aug) and suggest a first cap of $25-50bn; public sources put returns near zero to two basis points under ample reserves (5 Nov speech).
 
 ## Tariff (customs) refunds
 Expected late (30 Apr), pulled forward (4 May), slow through June (25 Jun), then a surge (2 Jul): about $166bn in all,
@@ -41,5 +41,6 @@ second-quarter financing need as refund timing, not a weaker deficit (4 May).
 2021: two debt-limit scenarios for bill supply (8 Jan 2021). See `debt-limit-2027.md` for the link to the debt limit.
 
 ## What the site shows and does not
-Shows: settlements, Treasury cash, auctions, bills against repo. Does not show: the cash target, a supply forecast, refunds,
-the buyback effect, the refunding guidance. Table rows in `WHAT_THEY_WATCH.md`.
+Checked against the site's pages on 14 Dec 2026. Shows: settlements, auctions, buybacks, Treasury's daily cash, the quarter-end
+cash assumption from the borrowing estimates, tax dates, bills against repo. Does not show: a forecast path for cash or
+supply, intra-quarter guidance, customs refunds, the repo programme idea. Table rows in `WHAT_THEY_WATCH.md`.

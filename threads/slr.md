@@ -3,7 +3,7 @@
 The owner marked this very important on 14 Dec 2026.
 
 The dealers treat the leverage rule as the main reason repo has been calm in 2026. The site's pages and engine do not
-mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order:
+mention it (checked by reading the pages, 14 Dec 2026). The thread as the notes tell it, in date order:
 
 - **15 Oct 2020:** the leverage ratio was blamed for the repo spikes of September 2019 and March 2020; the dealers saw
   central clearing as a way to expand dealer room through netting, and as helping only part of the fragility.
@@ -35,7 +35,8 @@ mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order
   the GSIB score rule and liquidity rules that cut banks' demand for reserves.
 
 For the site: a quarterly table of each large bank's leverage exposure and unused room, from the banks' own public
-filings, and a line on the Funding pressure page. Rebuild every number from the banks' filings before the site says
+filings, and a line beside the funding gauge on the Repo market page; leveraged funds' and dealers' futures positions from the
+CFTC's weekly report would show the other half of the story. Rebuild every number from the banks' filings before the site says
 it.
 
 ## Hedge fund leverage and the basis (folded in from a proposed thread)

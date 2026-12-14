@@ -2,29 +2,50 @@
 
 Topics, dates and data that others track, each checked against what the site covers.
 
+## What the site already shows (read this before writing that a topic is not covered)
+
+Read from the site's pages and engine on the Tidewater branch `claude/zen-mccarthy-c18k8n` on 14 Dec 2026. A keyword search
+is not enough: the first pass of this table missed whole sections because the site uses plain words, not the dealers' terms.
+
+- **Liquidity:** settlement dates, maturing and settling amounts, auctions, net cash, buybacks, Fed purchases.
+- **Treasury's cash:** the daily balance, the quarter-end assumption from the borrowing estimates, tax dates; on the branch, a debt-limit line.
+- **Fed balances:** weekly reserves, reverse repo with the foreign official part, Treasury's account; the daily reverse repo; the Fed's plan (reinvestment and purchases).
+- **Repo market:** rates and volumes for tri-party, GCF and DVP; SOFR against the range and the fed funds rate; a funding gauge
+  (SOFR less the top of the range, the top-of-market repo rate less SOFR, GCF less tri-party, standing repo use, reserves) with a
+  30-day calendar of pressure dates; primary dealers' repo, reverse repo, net position and fails; month-ends; GSE cash; DTCC
+  GCF and sponsored volumes; standing repo day by day.
+- **Year-end:** year-ends, quarter-ends, day by day, dealers, term over the turn.
+- **Money funds (the core):** holdings by fund, family, dealer and sponsor; repo cleared at FICC; the monthly mix of
+  Treasuries, repo and the Fed's facility; collateral; Treasury-only funds; weekly holdings.
+- **Also:** a Fed page, Research, a roll calendar, the recap.
+- **Not on the site (checked):** the leverage ratio, the rate paid on reserves, bank assets, hedge fund or futures positions,
+  haircuts, GSIB scores, deposit rates, customs refunds, the liquidity coverage rule.
+
+## The table
+
 | Topic | First seen | Does the site cover it? | Official source to rebuild it from | Status |
 |---|---|---|---|---|
-| GSIB surcharge scores and year-end balance sheet | 10 Dec 2026 | No. The recap treats year-end as a calendar date only. | The Fed's final rule; the banks' public FR Y-15 filings | Research note approved by the owner on 14 Dec 2026; to start |
+| GSIB surcharge scores and year-end balance sheet | 10 Dec 2026 | Partly: the Year-end page shows year-ends, quarter-ends, dealers and term over the turn. No GSIB scores. | The Fed's final rule; the banks' public FR Y-15 filings | Research note approved by the owner on 14 Dec 2026; to start |
 | The Fed's reserve management purchases | 10 Dec 2026 | Yes on the Liquidity page; in the recap from the version of 14 Dec 2026. | The New York Fed's operational details | Built |
 | Bill paydowns and Treasury's cash balance as offsets into year-end | 10 Dec 2026 | Yes: Settlements and Treasury cash rows. | Treasury's daily statement and auction results | Covered |
 | The Fed's Basel III final rules more broadly | 10 Dec 2026 | No. | The Fed's rule and its press release | To consider with the GSIB note |
 | The debt limit, Treasury's cash rebuild and where the cash comes from | 8 Dec 2026 | On the branch, not yet on the live site: the figure, a Liquidity line and a sparing sentence in the Weekly. | Treasury's daily statement and Debt to the Penny | Built on the branch; waits for a publish |
 | Haircuts in sponsored and uncleared repo | 25 Nov 2026 | No mention found in the site's pages or engine on 14 Dec 2026. | The Fed staff note; the Office of Financial Research's repo data | To consider |
-| What dealers earn between clients: the spread between dealer-to-client and client-to-dealer repo rates | 1 Sep 2026 | No. The site shows SOFR and the tri-party rate, not the spread between the segments. | The New York Fed's article and its published rates | To consider: it is the nearest public measure to the desk's own business |
+| What dealers earn between clients: the spread between dealer-to-client and client-to-dealer repo rates | 1 Sep 2026 | Partly: tri-party, GCF and DVP rates and volumes are on the Repo market page, and GCF less tri-party is in the funding gauge. DVP less tri-party is not shown as a spread. | The New York Fed's article and its published rates | To consider: one line on data the site already reads |
 | Dealer balance sheet used on auction settlement days | 30 Oct 2026 | Partly: Settlements are in the recap, but not as a load on dealers. | The Fed staff note; the New York Fed's primary dealer statistics | To consider with the GSIB note |
-| The central clearing mandate and the cleared share of money fund and hedge fund repo | 29 Sep 2026 | Partly: the site tracks sponsored repo by fund and dealer, but not the mandate's dates or the cleared share of the whole market. | The SEC's rule; the clearing house's published volumes | To consider before June 2027 |
+| The central clearing mandate and the cleared share of money fund and hedge fund repo | 29 Sep 2026 | Partly: DTCC sponsored volumes and money funds' repo cleared at FICC are shown. Not the mandate's dates, uncleared bilateral or the share of the whole market. | The SEC's rule; the clearing house's published volumes | To consider before June 2027 |
 | Changes proposed to the standing repo facility: hours, central clearing, counterparties | 13 Nov 2026 | Partly: its use is on the repo market page; the proposals are not followed. | The speeches; the New York Fed's operating notices | Watch the Reading row |
 | Discount window readiness and collateral already pledged elsewhere | 13 Nov 2026 | No mention found on the pages. | The Fed's discount window pages and H.4.1 | Low priority for the repo pages |
-| Fed funds lending between banks as a sign of how reserves are spread | 16 Oct 2026 | No. The Liquidity page has the level of reserves only. | The Fed staff note; the New York Fed's fed funds data | To consider |
+| Fed funds lending between banks as a sign of how reserves are spread | 16 Oct 2026 | Partly: the fed funds rate is shown against SOFR and reserves are in the funding gauge. Fed funds volumes and who lends are not. | The Fed staff note; the New York Fed's fed funds data | To consider |
 | The cost of dollars through FX swaps against money markets | 4 Dec 2026 | No mention found. | The BIS paper; public cross-currency data are thin | Low priority: hard to rebuild from free sources |
-| The Fed's foreign repo facility and its limit per holder | 22 Aug 2026 | No mention found. | H.4.1, which shows the facility's use | To consider as one line on the Liquidity page |
+| The Fed's foreign repo facility and its limit per holder | 22 Aug 2026 | Partly: Fed balances shows the foreign official reverse repo balance each week. No limit per holder and no use of the foreign lending facility. | H.4.1, which shows the facility's use | Low priority |
 | A proposal to invest Treasury's cash balance in repo | 9 Nov 2026 | No. | Treasury's statements and the conference summary | Watch: it would change the Treasury cash row if adopted |
 | Stablecoin issuers and tokenised money funds as buyers of bills | 28 Sep 2026 | No mention found on the pages. | The San Francisco Fed letter (not yet read) | Not yet read |
 | The standing repo facility's take-up as a precondition for restarting purchases | 23 Nov 2026 | Yes on the repo market page; the link to the Fed's purchase decision is not drawn. | The New York Fed's operation results | Covered; the link is a point for the Reading row |
-| Where SOFR prints against the administered rate that pays interest on reserves | 9 Nov 2026 | Partly: SOFR against the target range is shown; the spread to the administered rate is not on the pages. | The Fed's rate announcements and the New York Fed's SOFR | To consider |
+| Where SOFR prints against the administered rate that pays interest on reserves | 9 Nov 2026 | Partly: SOFR is shown against the target range and the fed funds rate. The rate paid on reserves is not on the pages. | The Fed's rate announcements and the New York Fed's SOFR | To consider |
 | Net new cash by settlement day and net bill supply, forecast ahead | 9 Nov 2026 | Partly: Settlements and Treasury cash rows look back and a week ahead; no supply forecast past the announced auctions. | Treasury's auction announcements and daily statement | Covered for announced auctions only; a forecast is the dealers' own |
 | Cash management bills and the size of regular bill cuts into December | 23 Nov 2026 | Partly: the site holds auction results. | Treasury's announcements | Covered |
-| The Treasury's cash target at quarter-end and the swing in April | 3 Dec 2026 | Partly: cash is shown; the target and the April tax swing are not. | Treasury's refunding statement | To consider |
+| The Treasury's cash target at quarter-end and the swing in April | 3 Dec 2026 | Mostly: Treasury's cash card shows the quarter-end assumption from the borrowing estimates and the tax dates. No forecast path between them. | Treasury's refunding statement | Covered in the main |
 | When the debt limit binds and when extraordinary measures run out (the x-date) | 6 Nov 2026 | On the Tidewater branch: monitoring and a rule for the Weekly. The binding date and the x-date are the dealers' estimates, which the site does not state. | Treasury's statement, its debt-limit page and public estimates | On the branch; waits for a publish |
 | The Fed's response to a binding limit: purchases held up while reserves are artificially high | 6 Nov 2026 | No. | The Fed's purchase calendar and statements | To consider with the debt-limit note |
 | The Fed's framework review: shorter portfolio, foreign official reverse repo pool, a demand-driven model, clearer limits on crisis purchases | 30 Nov 2026 | No. | The Fed's review announcements and speeches | Watch the Reading row for the review's conclusions |
@@ -36,7 +57,7 @@ Topics, dates and data that others track, each checked against what the site cov
 | Bank liquidity rule changes, and discount window pre-positioning for credit | 30 Nov 2026 | No. | The Fed's proposals when issued | Watch for a proposal before year-end |
 | Where the FOMC's dots stand against its earlier path | 10 Dec 2026 | Partly: the FOMC dates are shown, not the projections. | The Fed's summary of projections | Low priority for the repo pages |
 | Bills against matched swap rates | 29 Sep 2026 | Partly: bills against term SOFR are on the Bills v repo row; the swap measure is not. | Treasury bill rates and published term rates | To consider |
-| Money fund purchases of bills against sales of repo, month by month | 17 Sep 2026 | Partly: the site holds the monthly filings and shows repo and Treasury holdings; the swap between them is not told. | The SEC's money fund filings | To consider |
+| Money fund purchases of bills against sales of repo, month by month | 17 Sep 2026 | Yes: the Asset mix page shows Treasuries, repo and the Fed's facility by month for the funds. | The SEC's money fund filings | Covered |
 | Money fund yield advantage over deposits | 17 Sep 2026 | No (see the row of 30 Nov). | The Fed's H.8 and money fund yield data | To consider |
 | Dealer repo and reverse repo balances at the largest banks, quarter on quarter | 15 Oct 2026 | No. | The banks' earnings filings; the Fed's FR 2004 primary dealer data | To consider with the leverage row |
 | Leveraged funds' short futures position and the basis trade | 8 Oct 2026 | No (see the row of 30 Nov). | CFTC's weekly reports | To consider |
@@ -51,10 +72,10 @@ Topics, dates and data that others track, each checked against what the site cov
 | Foreign demand for Treasuries and bills, from the TIC data | 19 Oct 2026 | No. | Treasury's TIC release | Outside the repo scope; low priority |
 | A Treasury facility to invest spare cash in repo: design, size and start | 23 Jul 2026 | No (the 9 Nov row notes the proposal). Expected to start by the May 2027 refunding, with small caps at first. | Treasury's refunding documents and advisory committee papers | Watch the Reading row |
 | The size of the long-end buyback and what it does to bill supply and leverage demand | 26 Aug 2026 | Partly: buyback schedules are on the pages; the effect on supply is not told. | Treasury's buyback schedule and announcements | To consider |
-| Treasury's cash target at the end of October and December | 5 Aug 2026 | Partly (see 3 Dec row): the end-of-month balance is shown. | Treasury's financing estimates | Covered in part |
-| Sponsored repo activity against SOFR volume as a sign of hedge fund demand | 3 Sep 2026 | Yes: the sponsored repo pages. | The clearing house's published volumes and the New York Fed | Covered |
-| The Fed's foreign repo pool: balance and the rate it offers | 9 Sep 2026 | No mention found. | H.4.1 and the New York Fed | To consider |
-| Canadian banks' October year-end as a funding date | 30 Jul 2026 | No. | The banks' reporting calendar | Low priority |
+| Treasury's cash target at the end of October and December | 5 Aug 2026 | Mostly: the quarter-end assumption is shown; intra-quarter guidance (end of October) is not. | Treasury's financing estimates | Covered in the main |
+| Sponsored repo activity against SOFR volume as a sign of hedge fund demand | 3 Sep 2026 | Yes: DTCC sponsored volumes and SOFR volume on the Repo market page, and the sponsored repo pages. | The clearing house's published volumes and the New York Fed | Covered |
+| The Fed's foreign repo pool: balance and the rate it offers | 9 Sep 2026 | Partly: the balance is on Fed balances each week (H.4.1). The rate offered is not. | H.4.1 and the New York Fed | Low priority |
+| Canadian banks' October year-end as a funding date | 30 Jul 2026 | Yes: the funding gauge's calendar carries the Canadian banks' quarter-end. | The banks' reporting calendar | Covered |
 | The cost to the Fed of paying interest on reserves | 14 Jul 2026 | No. | The Fed's annual financial statements | Low priority; a political theme |
 | Flow of funds: who is buying Treasuries, bills and agencies | 16 Sep 2026 | No. | The Fed's Z.1 release | Outside the repo scope; to consider |
 | Banks' securities holdings, repo and deposits by quarter | 10 Sep 2026 | No. | The banks' Y-9C filings | To consider with the leverage row |
@@ -71,7 +92,7 @@ Topics, dates and data that others track, each checked against what the site cov
 | The advisory committee's estimate of what Treasury could earn lending spare cash into repo | 5 Nov 2026 | No (see the facility rows). | The committee's report of May 2026 | Fold into the facility row |
 | A Treasury Market Practices Group working group on stablecoins and tokenised Treasuries | 5 Nov 2026 | No. | The group's publications on the New York Fed's site | Watch the Fed watch source |
 | U.S. money fund assets at about $8tn | 7 Dec 2026 | Yes: money fund pages. | ICI weekly data | Covered |
-| Reserves as a share of bank assets, against SOFR's gap to the rate paid on reserves | 28 May 2026 | No mention found in the site's pages or engine on 14 Dec 2026. | The Fed's H.4.1 and H.8, and the New York Fed's SOFR | To consider: it shows where reserves stop being ample |
+| Reserves as a share of bank assets, against SOFR's gap to the rate paid on reserves | 28 May 2026 | Partly: the level of reserves is in the funding gauge (ranked in its own history). The ratio to bank assets and the gap to the rate paid on reserves are not. | The Fed's H.4.1 and H.8, and the New York Fed's SOFR | To consider: high in `SITE_IDEAS.md` |
 | Treasury's first request to its advisory committee on repo, and the committee's May report | 7 May 2026 | No (the facility rows above). | Treasury's May 2026 refunding documents | Fold into the facility row |
 | The timing of customs refunds seen through Treasury's financing estimates | 4 May 2026 | No (see the 25 Jun row). | Treasury's financing estimates | Fold into the refund row |
 | Standing repo take-up at quarter-ends and coupon settlements | 1 Apr 2026 | Yes: standing repo use is on the repo market page. | The New York Fed's operation results | Covered |
@@ -83,7 +104,7 @@ Topics, dates and data that others track, each checked against what the site cov
 | Direct payments to households funded by tariff receipts as a bill supply risk | 10 Mar 2026 | No. | Treasury's financing estimates | Low priority |
 | The Fed's interest cost on reserves and the reverse repo facility, year by year | 4 Mar 2026 | No (see the 14 Jul row). | The Fed's financial statements | Low priority; a political theme |
 | Pre-positioned collateral and discount window use as a way to reduce reserve demand | 4 Mar 2026 | No. | The Fed's discount window data and rules | Watch for liquidity rule proposals |
-| The Fed's portfolio duration and the share of bills in it | 10 Feb 2026 | Partly: the Fed plan table shows purchases, not the portfolio's structure. | The Fed's H.4.1 and its holdings by maturity | To consider |
+| The Fed's portfolio duration and the share of bills in it | 10 Feb 2026 | Partly: Fed holdings are read for settlements and the plan table shows purchases. The portfolio's structure is not shown. | The Fed's H.4.1 and its holdings by maturity | To consider |
 | The Fed's start of reserve management purchases on 12 Dec 2025 at $40bn a month | 10 Dec 2025 | Yes: the Liquidity page; in the recap from 14 Dec 2026. | The New York Fed's purchase schedules | Built |
 | Round-the-clock redemption of tokenised cash and bank deposits, and the Fed's emergency liquidity | 9 Dec 2025 | No. | The BIS and Fed papers on run risk | Low priority; read with the tokenisation row |
 | A government shutdown's effect on tax processing and the cash balance | 29 Jan 2026 | No. | Treasury's daily statement during a shutdown | Watch if a funding deadline nears |
@@ -93,11 +114,11 @@ Topics, dates and data that others track, each checked against what the site cov
 | Repo haircuts: share with no haircut and the market practices group's stance | 13 Mar 2025 | No (see the 25 Nov 2026 row). | The OFR's repo data and the group's publications | To consider; the Fed staff note of Nov 2026 followed |
 | The Home Loan Banks' deposit accounts and fed funds volumes | 13 Mar 2025 | No. | The FHLBs' financial reports; the New York Fed's fed funds data | Low priority |
 | Earlier debt-limit episodes (2021, 2025) as seen by the dealers | 18 Mar 2025 | Built on the Tidewater branch (the debt-limit note holds both episodes). | Treasury's statement | Covered on the branch |
-| How fast the Fed shortens its Treasury portfolio towards the maturity mix of outstanding debt | 27 Feb 2025 | Partly (see the 10 Feb 2026 row): purchases are shown, the portfolio's maturity is not. | The Fed's H.4.1 and its portfolio data | To consider |
+| How fast the Fed shortens its Treasury portfolio towards the maturity mix of outstanding debt | 27 Feb 2025 | Partly (see the 10 Feb 2026 row): holdings are read, the portfolio's maturity is not shown. | The Fed's H.4.1 and its portfolio data | To consider |
 | Sponsored repo at the primary dealers: size, share cleared, settlement route | 13 Feb 2025 | Yes: the sponsored repo pages and Home dealer columns; the dealers' split between client-to-dealer and dealer-to-client is not shown. | The clearing house's volumes and the Fed's primary dealer statistics | Covered in part |
 | Reserves as a share of bank assets at 15.7% and 12% as the ample threshold | 20 Feb 2025 | No (see the 28 May 2026 row). | The Fed's H.4.1 and H.8 | To consider with the reserves-to-assets row |
 | Hedge fund Treasury positions and repo borrowing against the 2019 peak, from the SEC's quarterly fund statistics | 30 Jan 2025 | No mention of hedge fund leverage found in the site's pages. | The SEC's private fund statistics | To consider with the leverage and futures rows |
-| The fed funds rate's gap to tri-party repo after changes to the reverse repo rate | 23 Jan 2025 | No. | The New York Fed's rates data | Low priority |
+| The fed funds rate's gap to tri-party repo after changes to the reverse repo rate | 23 Jan 2025 | Partly: both rates are read; the gap is not shown. | The New York Fed's rates data | Low priority |
 | Bank deposit rates against money fund yields through the cycle | 10 Jan 2025 | No (see the 30 Nov 2026 row). | The Fed's H.8 and bank deposit costs from the Y-9C | To consider |
 
 ## Threads

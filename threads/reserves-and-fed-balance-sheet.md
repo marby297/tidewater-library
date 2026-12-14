@@ -46,9 +46,10 @@ demand for reserves through liquidity rules (4 Mar, 30 Nov).
 - Use history in the notes: about $30bn mid-Feb 2026; $1m on 31 Mar; scant from March to November; $23-42bn a day late Nov to 2 Dec.
 
 ## What the site shows and does not
-Shows: the Fed plan table (reinvestment and purchases), reserves, standing repo use on the repo market page.
-Does not show: reserves as a share of bank assets, the gap between SOFR and the rate paid on reserves, the width of the ample
-range, the portfolio's maturity, or the framework review. Table rows in `WHAT_THEY_WATCH.md`.
+Checked against the site's pages on 14 Dec 2026. Shows: the Fed plan table (reinvestment and purchases), weekly reserves and
+reverse repo with the foreign official part, reserves ranked in their own history inside the funding gauge, SOFR against the
+range and the fed funds rate, standing repo use day by day. Does not show: reserves as a share of bank assets, the gap
+between SOFR and the rate paid on reserves, the portfolio's maturity, or the framework review. Table rows in `WHAT_THEY_WATCH.md`.
 
 ## What to watch
 The mid-December purchase calendar; the framework review's conclusions around year-end or the first quarter; liquidity

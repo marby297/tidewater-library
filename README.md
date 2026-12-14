@@ -22,6 +22,7 @@ information and ideas and speech").
   lists public research and the desk's own notes that bear on repo: the link and a summary, with no file kept.
 - `HOW_THEY_SAY_IT.md`: phrasing and structure worth learning from, for the recap's voice.
 - `HOW_THEY_SHOW_IT.md`: which charts and tables carry which point, as ideas for the site's pages.
+- `VOICE.md`: the one-page version of the two files above, with what not to borrow.
 - `WHAT_THEY_WATCH.md`: topics, dates and data others track, each checked against what the site covers.
 
 ## Where to start

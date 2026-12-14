@@ -10,14 +10,14 @@ threads above for the leverage ratio, the GSIB score and clearing.
 | Section | Covered by the site? |
 |---|---|
 | The Fed's four rates and the band | Partly: the target range and SOFR are shown, not the rate paid on reserves |
-| The Fed's balance sheet, QE and QT, earnings | Partly: the Fed plan and reserves tables |
+| The Fed's balance sheet, QE and QT, earnings | Partly: the Fed plan, weekly balances and reserves in the funding gauge |
 | Deposits and deposit insurance | No |
-| Home Loan Bank activity | No |
+| Home Loan Bank activity | Partly: GSE cash is on the Repo market page; no advances or fed funds lending |
 | The debt ceiling | On the Tidewater branch |
-| Repo, the cash-futures basis and hedge funds | Partly: repo pages and sponsored repo; no basis or hedge fund leverage |
-| Central clearing | Partly: sponsored repo pages |
+| Repo, the cash-futures basis and hedge funds | Partly: repo rates and volumes by segment and sponsored repo; no basis or hedge fund leverage |
+| Central clearing | Partly: sponsored repo pages, DTCC sponsored volumes and money funds' repo cleared at FICC; no whole-market share |
 | Treasury bills | Yes: bills against repo and the supply rows |
-| The GSIB score | No: the GSIB note was approved on 14 Dec 2026 |
+| The GSIB score | Partly: a Year-end page; no scores (the GSIB note was approved on 14 Dec 2026) |
 | Commercial paper and liquidity pools | No |
 | Minimum haircuts, Basel III endgame, leverage ratio, liquidity rules | No |
 
@@ -124,8 +124,8 @@ link them.
 
 - **Three segments, three prices.** Money funds lend to dealers (the tri-party rate, the lowest); dealers trade with each
   other (cleared, higher); dealers lend to hedge funds (the highest, about the 75th percentile of SOFR). The spread
-  between them is what dealers earn, and it widens at quarter-end. This is the missing view in the site's repo pages,
-  which show SOFR and the tri-party rate but not the segments or the spread (see the 1 Sep 2026 row above).
+  between them is what dealers earn, and it widens at quarter-end. The site's Repo market page already shows the three
+  segments' rates and volumes and GCF less tri-party; what it lacks is DVP less tri-party as the dealers' spread.
 - **Who is on each side.** Hedge funds are the biggest private cash borrowers ($3tn in late 2025); money funds the biggest
   lenders ($3tn in Jan 2026). Hedge funds also lend about $1.3tn. Government money funds are over 80% of money fund assets.
 - **How much is cleared.** Money funds' cleared repo was near 40% in the first quarter of 2026; dealer-to-hedge-fund cleared

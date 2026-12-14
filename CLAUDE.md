@@ -22,6 +22,12 @@ the PDFs unless the owner asks; the summaries are the point.
 
 - Some early PDFs (Oct and Nov 2020, Jan 2021) carry an internal-restriction label. The owner said on 14 Dec 2026 to keep them.
 
+## Two habits learned the hard way
+
+- Before writing that the site does not cover a topic, read the map at the top of `WHAT_THEY_WATCH.md` and the page itself.
+  A keyword search is not proof: the site uses plain words, not the dealers' terms.
+- Take dates, rate decisions and levels from official data (the site's published files or the source), never from a note.
+
 ## Adding a note
 
 Use the `library-intake` skill (`.claude/skills/library-intake/SKILL.md`): duplicate check, index row and tags, working files,
@@ -30,7 +36,7 @@ threads, then `short`, `check`, `lint`, commit and push. To answer questions use
 ## Files
 
 `BRIEF.md` the story; `QUESTIONS.md` short answers; `GLOSSARY.md` terms; `index_short.md` and `INDEX.md` the notes; `threads/`
-the themes; `WHAT_THEY_WATCH.md`, `HOW_THEY_SAY_IT.md`, `HOW_THEY_SHOW_IT.md` the working files; `SITE_IDEAS.md` the backlog for
+the themes; `WHAT_THEY_WATCH.md`, `HOW_THEY_SAY_IT.md`, `HOW_THEY_SHOW_IT.md` the working files; `VOICE.md` the one-page voice and charts sheet; `SITE_IDEAS.md` the backlog for
 the site; `DECISIONS.md` the owner's calls (check it before asking a question the owner has already answered).
 
 ## Token habits

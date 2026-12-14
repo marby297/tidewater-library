@@ -29,8 +29,9 @@ the November month-end.
 - Funds and stablecoins: stablecoins are moving to pay interest while funds explore blockchains (7 Mar 2025).
 
 ## What the site shows and does not
-Shows: monthly fund holdings from the filings, flows pages. Does not show: bank deposit rates, the yield gap, the deposit
-beta, funds' sales of repo to buy bills month by month. Table rows in `WHAT_THEY_WATCH.md`.
+Checked against the site's pages on 14 Dec 2026. Shows: monthly fund holdings from the filings, the mix of Treasuries, repo
+and the Fed's facility by month (so a swap from repo into bills is visible), Treasury-only funds, flows pages. Does not show:
+bank deposit rates, the yield gap, the deposit beta. Table rows in `WHAT_THEY_WATCH.md`.
 
 ## What to watch
 Weekly fund assets (ICI); deposit costs (the Fed's H.8); the yield edge after the December and January rate moves.

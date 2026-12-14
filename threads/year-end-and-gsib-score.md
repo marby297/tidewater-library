@@ -11,10 +11,15 @@ through size, interconnectedness and short-term wholesale funding; cross-currenc
 ## The rule
 - **Proposal (2023 and Mar 2026):** average over the year instead of the year-end snapshot, narrow the score bands from
   100bp to 20bp to cut cliff effects, daily averages for more components, index coefficients to nominal GDP.
-- **Final rule, 10 Dec 2026:** close to the proposal; it lowers scores and cuts capital requirements in total by an estimated
-  3.9%. Annual averaging starts only with the new reporting form in 2028, so the year-end snapshot counts this year and
-  next (10 Dec). The 30 Nov outlook had guessed the 2027 average could count for the 2028 score; the final rule did not
-  bring it forward.
+- **Final rule (10 Dec 2026 note):** close to the proposal; it lowers scores and cuts capital requirements in total by an
+  estimated 3.9%. It takes effect at the start of 2028 with the new reporting form, and averaging begins with that form.
+- **What applies sooner:** the method 2 changes that do not need the new form (updated coefficients, the narrower bands and
+  the revised short-term wholesale funding measure) are applied to data on the current form, including year-end 2025 and
+  2026 data, to set the 2028 surcharges. The Fed intends to cap 2027 method 2 surcharges at their 2026 levels.
+- **So the snapshot still counts:** year-end 2026 data feed the 2028 and 2029 surcharges and year-end 2027 data feed 2029 and
+  2030. Method 1 becomes the binding method for two of the eight banks. Scores have risen since late 2025, so the note expects
+  more trimming into this year-end. The 30 Nov outlook had guessed the 2027 average could count for 2028; it does not.
+- This timetable is the note's reading. The research note must take it from the rule text itself.
 - Banks cannot ignore the year-end in 2026 or 2027: ignoring it would need sharper cuts early in 2027 (30 Jul).
 
 ## What the dealers expected for 2026 year-end
