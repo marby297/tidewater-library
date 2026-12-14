@@ -6,6 +6,11 @@ The owner's calls, with dates, so a later session does not ask again. Newest fir
   as a read-only review step before each edition. The owner wants it automatic (14 Dec 2026): built and
   recommended by the Tidewater session, since library sessions change nothing in Tidewater. No numbers unless Tidewater can
   verify and rebuild them from an official source itself. No text from notes or the working files.
+- **How the automatic voice review was built (reported by the Tidewater session, 14 Dec 2026):** the five checks are carried
+  into Tidewater as its own rules in its own wording, not read from here at run time, and the runner does not read this
+  library. A Tidewater test checks that no engine file names the library and that no ten-word run of library wording is in the
+  site. It is on the engine branch and waits for the owner's "publish". A change to `VOICE.md` reaches Tidewater only when the
+  owner approves carrying it over. Keep `VOICE.md` free of anything the site could not say in its own voice.
 - **Nothing is done to Tidewater from a library session.** No changes to its repos, environment, site or runner. Anything
   wanted there is sent as a message to the original Tidewater session, which then makes its own recommendation to the owner.
 - **Guardrail hook added** at the owner's word: `.claude/hooks/guard.py`, wired in `.claude/settings.json`, with a self-test
