@@ -42,3 +42,23 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
   figures in a pair finish one thought across their captions.
 - **A change decomposed.** The move in the dot plot is split into the part a simple rule explains and the part it
   does not, and the unexplained part is read as the shift in stance.
+
+## From the notes of 17 Sep to 4 Nov 2026
+
+- **Bills against matched swaps, benchmark by benchmark.** A line per bill tenor against the overnight swap rate for
+  the same term shows when bills turn cheap. The site could show this beside its bills versus repo table.
+- **Money fund flows year to date against several earlier years,** and money fund yield less deposit rates over
+  time. The pair makes the stall and its cause visible together.
+- **A simple flow diagram of one mechanism.** A drawing of cash moving between a fund, a dealer and a hedge fund, with
+  the cycle marked, replaces a paragraph of explanation.
+- **Money fund portfolio change by asset, month on month,** as stacked bars of repo, bills, coupons, floating rate
+  notes and agencies. The month a fund sells repo to buy bills is clear at a glance.
+- **Dealer repo and reverse repo balances for each large bank, quarter on quarter,** as a small table with the total.
+- **Futures positions by type of holder in risk terms and in notional terms,** side by side, so a change in notional
+  can be told apart from a change in risk.
+- **A table of auction sizes by month and maturity for the next two years,** with a calendar-year total, and a second
+  table giving the financing need, the Fed's share and the net bills to investors.
+- **Flows by region and instrument,** a table for foreign purchases with the six-month average beside the latest month.
+- **A table of how each way of clearing works,** repeated in two notes, showing it is the reference piece in the set.
+- **A diagram of the size of the repo market by way of clearing,** cleared, tri-party and uncleared bilateral, split
+  by collateral type.

@@ -56,3 +56,25 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
 - **A strategy note ends on a short list of positions by theme.** Duration, curve, inflation, money markets, swap
   spreads and volatility each get one or two lines, so a reader can check a view in ten seconds.
 - **A long outlook opens with seven bullets, each a full claim.** A reader who stops there still has the argument.
+
+## From the notes of 17 Sep to 4 Nov 2026
+
+- **Admitting a half-right call in the title.** One note says in its title that the author was partly right and partly
+  wrong, then sets out which half was which. A position that was closed is stated with its entry and exit levels. It
+  is the clearest example in the set of how a dealer marks its own record.
+- **Two narratives, then the reason they differ.** A note lays out the two stories the market is telling at once, one
+  from bills and one from overnight funding, and then spends its middle paragraph explaining the gap.
+- **A mechanism told as a chain.** Money fund cash to dealer, dealer to hedge fund, hedge fund buys a bond, the seller
+  holds cash that goes back into a fund or a deposit. The reader can repeat it. The recap's explanation of why a
+  rate moved could be told as a chain in the same way.
+- **Several suspects, each cleared or charged.** The slowdown in fund inflows is taken through equity buying,
+  saving rates, loans and new issuance in turn, and each is ruled in or out in a sentence. This is how the desk's own
+  guide asks for a cause to be handled: said only when it holds.
+- **A caution is built in before the data.** Where one source is known to be unreliable, the note says so and then
+  gives the figure without it as well.
+- **The official's remarks as the hook.** A primer opens by saying what a regulator highlighted, then organises the
+  rest around the points left open. It gives a reader a reason to keep reading.
+- **A trade line that states what changed.** A refunding note gives the view, the entry and exit levels, and the
+  reason for closing in one short paragraph.
+- **A date and a number for each pressure.** "This week" statements say how many billions settle on which days, so a
+  reader can tell the size of the pressure without a chart.

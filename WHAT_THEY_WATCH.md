@@ -35,3 +35,17 @@ Topics, dates and data that others track, each checked against what the site cov
 | The effect of clearing on SOFR: the OFR's estimate of roughly 1bp | 30 Nov 2026 | No. | The OFR's October 2026 analysis | To consider with the clearing row |
 | Bank liquidity rule changes, and discount window pre-positioning for credit | 30 Nov 2026 | No. | The Fed's proposals when issued | Watch for a proposal before year-end |
 | Where the FOMC's dots stand against its earlier path | 10 Dec 2026 | Partly: the FOMC dates are shown, not the projections. | The Fed's summary of projections | Low priority for the repo pages |
+| Bills against matched swap rates | 29 Sep 2026 | Partly: bills against term SOFR are on the Bills v repo row; the swap measure is not. | Treasury bill rates and published term rates | To consider |
+| Money fund purchases of bills against sales of repo, month by month | 17 Sep 2026 | Partly: the site holds the monthly filings and shows repo and Treasury holdings; the swap between them is not told. | The SEC's money fund filings | To consider |
+| Money fund yield advantage over deposits | 17 Sep 2026 | No (see the row of 30 Nov). | The Fed's H.8 and money fund yield data | To consider |
+| Dealer repo and reverse repo balances at the largest banks, quarter on quarter | 15 Oct 2026 | No. | The banks' earnings filings; the Fed's FR 2004 primary dealer data | To consider with the leverage row |
+| Leveraged funds' short futures position and the basis trade | 8 Oct 2026 | No (see the row of 30 Nov). | CFTC's weekly reports | To consider |
+| The cheapest-to-deliver bond lengthening in Treasury futures | 8 Oct 2026 | No. | The exchange's contract specifications | Low priority |
+| Cash Treasury clearing at the end of 2026 and repo on 30 Jun 2027 | 6 Oct 2026 | Partly (see the row of 30 Nov): the cash date is new. | The SEC's rule and its extensions | To consider before the end of 2026 |
+| Collateral in lieu and agent clearing | 6 Oct 2026 | No. | FICC's rulebook and announcements | To consider with the clearing row |
+| Cross-margining between repo and futures | 6 Oct 2026 | No. | The SEC's April 2026 approval | Low priority |
+| Guidance on auction sizes and when a rise starts | 4 Nov 2026 | No. | Treasury's refunding statement | To consider: the August 2027 refunding is the date to watch |
+| A SOFR-linked floating rate note | 4 Nov 2026 | Partly: the refunding documents are a Fed watch source; the proposal is not followed. | Treasury's refunding statements and advisory committee minutes | Watch the Reading row |
+| Treasury buybacks, liquidity and cash management, and their maximum sizes | 4 Nov 2026 | Yes in part: buyback schedules are on the pages. | Treasury's buyback schedule | Covered |
+| The 7-year note moving to quarterly new issues from March 2027 | 4 Nov 2026 | No. | Treasury's refunding statement | Low priority; it matters for the auction calendar |
+| Foreign demand for Treasuries and bills, from the TIC data | 19 Oct 2026 | No. | Treasury's TIC release | Outside the repo scope; low priority |
