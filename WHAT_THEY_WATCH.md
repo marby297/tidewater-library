@@ -65,3 +65,9 @@ Topics, dates and data that others track, each checked against what the site cov
 | Whether purchases could be cut to zero, and the possibility of restarting runoff | 5 Jun 2026 | Partly: the Fed plan table shows reinvestment and purchases; the options are not discussed. | The Fed's monthly purchase calendar | Covered in part |
 | Equity financing costs against Treasury repo | 23 Jun 2026 | No. | Prime broker data are not public | Out of scope |
 | The first-quarter bank balance sheet expansion at the largest banks | 1 Jun 2026 | No (see the row of 10 Sep). | The banks' Y-9C filings | To consider with the leverage row |
+| Central clearing of the Fed's own standing repo operations: dealer netting, FOMC study, legal limits | 5 Nov 2026 | No. | FOMC minutes (Oct 2025, Mar 2026) and New York Fed remarks | Watch the Reading row: it ties to the clearing and facility rows above |
+| Purchases set to zero from mid-August: the three considerations the Desk weighs | 22 Sep 2026 | Partly: the Fed plan table shows the purchase amounts; the reasons are not told. | The Desk's speeches and the Implementation Note | Covered in part |
+| Repo-led against securities-led ways to supply reserves (Bank of England, ECB) | 22 Sep 2026 | No. | The central banks' framework pages | Low priority; context for the Fed's framework review |
+| The advisory committee's estimate of what Treasury could earn lending spare cash into repo | 5 Nov 2026 | No (see the facility rows). | The committee's report of May 2026 | Fold into the facility row |
+| A Treasury Market Practices Group working group on stablecoins and tokenised Treasuries | 5 Nov 2026 | No. | The group's publications on the New York Fed's site | Watch the Fed watch source |
+| U.S. money fund assets at about $8tn | 7 Dec 2026 | Yes: money fund pages. | ICI weekly data | Covered |
