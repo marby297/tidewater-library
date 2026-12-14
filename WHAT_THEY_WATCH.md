@@ -107,6 +107,8 @@ mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order
   new room for broker-dealers at over $2tn, and the minimum long-term debt and loss-absorbing requirements fall.
 - **13 Mar 2025:** already expected to ease balance sheet limits in repo, alongside mandatory clearing, with attention
   shifting to margin.
+- **30 Jan 2025:** hedge funds' Treasury positions and repo borrowing were already above the 2019 peak; the dealers
+  saw sponsored repo as widening dealer capacity.
 - **Dec 2025:** the dealers expected balance sheets to scale back up after year-end and swap spreads to widen.
 - **Q1 2026:** early adopters added about $1tn of leverage exposure at six banks (22 Apr); about $1.7tn across the
   large banks in the first half (3 Sep); close to $2tn by September, with about $4tn of room still unused (30 Nov).
@@ -127,3 +129,4 @@ it.
 | How fast the Fed shortens its Treasury portfolio towards the maturity mix of outstanding debt | 27 Feb 2025 | Partly (see the 10 Feb 2026 row): purchases are shown, the portfolio's maturity is not. | The Fed's H.4.1 and its portfolio data | To consider |
 | Sponsored repo at the primary dealers: size, share cleared, settlement route | 13 Feb 2025 | Yes: the sponsored repo pages and Home dealer columns; the dealers' split between client-to-dealer and dealer-to-client is not shown. | The clearing house's volumes and the Fed's primary dealer statistics | Covered in part |
 | Reserves as a share of bank assets at 15.7% and 12% as the ample threshold | 20 Feb 2025 | No (see the 28 May 2026 row). | The Fed's H.4.1 and H.8 | To consider with the reserves-to-assets row |
+| Hedge fund Treasury positions and repo borrowing against the 2019 peak, from the SEC's quarterly fund statistics | 30 Jan 2025 | No mention of hedge fund leverage found in the site's pages. | The SEC's private fund statistics | To consider with the leverage and futures rows |
