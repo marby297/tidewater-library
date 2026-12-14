@@ -7,7 +7,7 @@ reads the matching primer before the notes that depend on it.
 
 | Primer | What it teaches | Matching threads |
 |---|---|---|
-| `notes/2024/2024-01-03_barclays_us-money-markets_short-rate-primer.pdf` (3 Jan 2024) | The whole short end in one 208-page deck: the Fed's four rates and band, balance sheet, deposits, Home Loan Banks, debt ceiling, repo and basis, clearing, bills, GSIB score, commercial paper, liquidity pools, haircuts, Basel III endgame, leverage ratio, liquidity rules. | All; for the leverage ratio and the GSIB score see the threads in What they watch |
+| `notes/2024/2024-01-03_barclays_us-money-markets_short-rate-primer.pdf` (3 Jan 2024; read in full, summarised in What they watch) | The whole short end in one 208-page deck: the Fed's four rates and band, balance sheet, deposits, Home Loan Banks, debt ceiling, repo and basis, clearing, bills, GSIB score, commercial paper, liquidity pools, haircuts, Basel III endgame, leverage ratio, liquidity rules. | All; for the leverage ratio and the GSIB score see the threads in What they watch |
 | `notes/2026/2026-10-06_barclays_us-money-markets_treasury-clearing-primer.pdf` (6 Oct 2026) | How the clearing mandate works and how each way of clearing differs on margin and balance sheet. | Clearing rows; SLR and primary dealer threads |
 | Liberty Street Economics, three posts of 28-30 Sep 2026 (public, rows below) | Who trades repo, how the cash moves, and what the central bank does. | Repo market page; standing repo rows |
 | The New York Fed's framework for the Treasury repo market (public, 1 Sep 2026, row below) | The Desk's split of overnight repo into client-to-dealer, interdealer and dealer-to-client. | Repo market page; primary dealer thread |

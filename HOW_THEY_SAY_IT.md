@@ -177,3 +177,16 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
 - **Extract notes say so.** A republished or edited extract names the longer note it came from and its date.
 - **A bold claim is tested against the data in the same sentence.** The 2025 runoff note says officials saw "signs" of
   tightness, then lists the measures that show none.
+
+## From the 2024 primer (how a primer teaches)
+
+- **One claim a slide, defined before it is used.** A term is explained once, in a line, the first time it appears, and
+  later slides rely on it. A primer for the site would do the same on first mention.
+- **"In theory ... in practice."** The note states what should not matter and then what the Fed actually does, with
+  two dated examples. It makes the point without argument.
+- **A rule is paired with its consequence for markets.** Each rule is followed by who gains, who loses and which
+  rate moves. The reader gets an explanation and a use for it.
+- **Earlier notes are cited by title and date in a footnote,** so a reader can go deeper; claims that rest on someone
+  else's work name the study.
+- **Honest about uncertainty on the page.** Where an estimate may be too low, the note says so, and it says what data
+  it does not have.

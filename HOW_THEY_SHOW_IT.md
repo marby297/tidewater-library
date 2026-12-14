@@ -132,3 +132,13 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 
 - **Share of repo trades by haircut size,** including negative haircuts, from regulators' data.
 - **A cash balance path under two debt-limit timings,** drawn together.
+
+## From the 2024 primer
+
+- **A ladder of the four rates,** with the band, the floor and the rate paid on reserves drawn in order.
+- **Boxes and arrows for a trade or a chain:** who lends cash, who lends collateral, who guarantees. One for repo, one
+  for tri-party in four steps, one for clearing.
+- **A table of access models,** one row each, with the same columns.
+- **A table of rules and their status:** proposal, what it is in brief, progress, outlook.
+- **Scores by bank by quarter** with a column for the change, so a year-end effect is visible.
+- **Stacked shares by type of holder or counterparty,** for who uses the reverse repo and who holds commercial paper.

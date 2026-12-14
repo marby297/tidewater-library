@@ -94,6 +94,9 @@ Topics, dates and data that others track, each checked against what the site cov
 The dealers treat the leverage rule as the main reason repo has been calm in 2026. The site's pages and engine do not
 mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order:
 
+- **3 Jan 2024 (the short-rate primer):** at that date excluding reserves and Treasuries from the leverage ratio was
+  described as no longer being actively considered, and only the minimum was left as an option; a year later relief was the
+  base case and the final rule reduced the buffer without excluding Treasuries.
 - **15 Oct 2020:** the leverage ratio was blamed for the repo spikes of September 2019 and March 2020; the dealers saw
   central clearing as a way to expand dealer room through netting, and as helping only part of the fragility.
 - **Background (20 Feb 2025 note).** The leverage ratio counts all assets without risk weights, so low-risk assets such as
@@ -190,3 +193,68 @@ threads above for the leverage ratio, the GSIB score and clearing.
 | The GSIB score | No: the GSIB note was approved on 14 Dec 2026 |
 | Commercial paper and liquidity pools | No |
 | Minimum haircuts, Basel III endgame, leverage ratio, liquidity rules | No |
+
+## What the primers teach (read in full on 14 Dec 2026)
+
+The owner said the primers are important. These are the points a session should carry from the 3 Jan 2024 short-rate
+primer, in the desk's own words. Anything with a number or a date was true then; the checks against later notes are
+marked. The 6 Oct 2026 clearing primer and the public repo series are in the Primers block of the index.
+
+**How the Fed steers the overnight rate**
+- The Fed has four rates: two it sets at each meeting to define the band, and two it administers, the rate paid on
+  reserves and the reverse repo rate. The reverse repo rate is the floor for everyone. The rate paid on reserves was
+  10bp above it then.
+- In theory it does not matter where the funds rate sits in the band. In practice the Fed acts when it comes within 5bp
+  of an edge: it cut the reserves rate in 2018 and raised the reverse repo rate in June 2021.
+- The reverse repo exists because non-banks cannot earn the reserves rate. The standing repo facility, created in July
+  2021, is a soft ceiling; a hard one would need wider access, all-day availability and no cap. (Check: by Nov 2026 the
+  facility had twice-daily operations and no aggregate limit, and dealers still could not net it.)
+- Ample reserves means banks can meet their liquidity needs without the Fed stepping in. Reserve demand moved up after
+  2019 because liquidity rules make it insensitive to the spread and banks now keep precautionary buffers, especially
+  after the March 2023 bank failures. (Check: from 2026 the dealers argue demand has flattened.)
+
+**The balance sheet and the Treasury's cash**
+- Runoff then ran at $95bn a month ($60bn Treasuries, $35bn mortgage bonds), with bills allowed to run off when coupons
+  fell short. The Treasury's cash account drains reserves when it rises; the Fed's earnings go to the Treasury and
+  stop when interest costs exceed income. (Check: runoff ended 1 Dec 2025.)
+- Deposit insurance fees create a wedge of more than 4bp that keeps U.S. banks from borrowing fed funds to earn the
+  reserves rate; the Home Loan Banks supply most fed funds, and non-U.S. banks borrow most of it.
+- Banks passed about half of the 2022-23 rate rises on to depositors; brokered deposits doubled to $1.2tn.
+
+**The debt limit**
+- A suspension versus an increase matters: after a suspension Treasury may return to a "business as usual" cash balance
+  of about a week of outflows. Extraordinary measures turn non-marketable debt into room for marketable debt; the
+  x-date is when cash and measures run out; Treasury can prioritise interest. Late resolution drains the cash account
+  first (adding reserves) and then refills it (draining them). The Fed could take delayed securities as repo
+  collateral at market prices. (The Tidewater debt-limit note already draws on the same logic.)
+
+**Repo**
+- The mechanics: who is long or short, haircuts agreed trade by trade, the clearing bank in tri-party, general against
+  specific collateral and why an issue goes special, and the Fed's securities lending (under 1% of its holdings).
+- About 75% of uncleared Treasury repo had no haircut, mostly offsetting positions or trades against the same
+  counterparty. About 70% of the dealers' repo was uncleared then. The rates: SOFR, its tri-party part (TGCR), the
+  interdealer GCF rate and a cleared bilateral rate.
+- The cash-futures basis trade: long the bond, short the future, financed in repo with thin margin. It unwound in 2019-20
+  and was crowded again by late 2023: hedge fund positions and repo borrowing were above the 2019 peak.
+
+**Clearing** (the mandate dates in this primer were a year earlier than today's: cash at end-2025 and repo mid-2026;
+by Oct 2026 they were end-2026 and 30 Jun 2027)
+- What clearing does: nets all trades against one counterparty, sets minimum margin, lowers bank capital weights, cuts
+  fails and shows regulators more. Its costs: margin, the clearing house's liquidity facility, and margin spirals,
+  because in March 2020 margin calls lifted funding demand about 23% and about half the margin cash ended up at the Fed.
+- Ways in: direct member; sponsored (margin on a gross basis); correspondent or prime broker; a tri-party model for cash
+  lenders with no margin but a security interest; and cross-margining between the clearing house and the futures
+  exchange. Sponsored clearing is the most used. Documentation was not standardised.
+- The note estimated the margin cost of clearing the uncleared repo was probably several times the clearing house's own
+  estimate. (Compare the OFR-based estimate of at most about $55bn in Mar 2026.)
+
+**Bills, the GSIB score and the rest**
+- Bills: the advisory committee's comfortable bill share rose from 15-20% to about 22-23%; money funds absorbed nearly
+  $2tn of 2023 supply with only a mild back-up; government funds held 32% of assets in bills against a 37% average,
+  room for another $200-300bn.
+- The GSIB score is a weighted sum of five categories; the capital buffer follows from it. The 2023 proposal to average
+  over the year, and to narrow the score bands from 100bp to 20bp, was meant to take the Q4 rush out of repo and cross
+  currency basis. (Check: final rule 10 Dec 2026; see the index.)
+- Commercial paper: up to 270 days, mostly under three months, issued mostly by financial firms, held by prime and
+  private liquidity funds. Liquidity rules: the 30-day liquidity coverage ratio, the stable funding ratio, three levels of
+  liquid assets with caps on the lower two.
