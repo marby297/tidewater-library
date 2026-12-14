@@ -171,3 +171,22 @@ tri-party and delivery-versus-payment; and weekly inventory of bills against cou
 counterparties, rebuilt from the money fund filings the site already holds; (2) the dealers' bill and coupon inventory
 from the same weekly statistics; (3) a standing line in the recap's standing repo row when the dealers' willingness
 to use it changes. Every number is rebuilt from the official source before the site says it.
+
+## The 2024 short-rate primer as a map (read on 14 Dec 2026)
+
+The primer's sections, with what the site covers today (checked 14 Dec 2026). Its rule details predate 2025: use the
+threads above for the leverage ratio, the GSIB score and clearing.
+
+| Section | Covered by the site? |
+|---|---|
+| The Fed's four rates and the band | Partly: the target range and SOFR are shown, not the rate paid on reserves |
+| The Fed's balance sheet, QE and QT, earnings | Partly: the Fed plan and reserves tables |
+| Deposits and deposit insurance | No |
+| Home Loan Bank activity | No |
+| The debt ceiling | On the Tidewater branch |
+| Repo, the cash-futures basis and hedge funds | Partly: repo pages and sponsored repo; no basis or hedge fund leverage |
+| Central clearing | Partly: sponsored repo pages |
+| Treasury bills | Yes: bills against repo and the supply rows |
+| The GSIB score | No: the GSIB note was approved on 14 Dec 2026 |
+| Commercial paper and liquidity pools | No |
+| Minimum haircuts, Basel III endgame, leverage ratio, liquidity rules | No |
