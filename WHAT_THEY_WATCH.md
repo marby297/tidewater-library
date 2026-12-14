@@ -71,3 +71,6 @@ Topics, dates and data that others track, each checked against what the site cov
 | The advisory committee's estimate of what Treasury could earn lending spare cash into repo | 5 Nov 2026 | No (see the facility rows). | The committee's report of May 2026 | Fold into the facility row |
 | A Treasury Market Practices Group working group on stablecoins and tokenised Treasuries | 5 Nov 2026 | No. | The group's publications on the New York Fed's site | Watch the Fed watch source |
 | U.S. money fund assets at about $8tn | 7 Dec 2026 | Yes: money fund pages. | ICI weekly data | Covered |
+| Reserves as a share of bank assets, against SOFR's gap to the rate paid on reserves | 28 May 2026 | No mention found in the site's pages or engine on 14 Dec 2026. | The Fed's H.4.1 and H.8, and the New York Fed's SOFR | To consider: it shows where reserves stop being ample |
+| Treasury's first request to its advisory committee on repo, and the committee's May report | 7 May 2026 | No (the facility rows above). | Treasury's May 2026 refunding documents | Fold into the facility row |
+| The timing of customs refunds seen through Treasury's financing estimates | 4 May 2026 | No (see the 25 Jun row). | Treasury's financing estimates | Fold into the refund row |

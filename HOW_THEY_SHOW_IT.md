@@ -93,3 +93,10 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
   banks, medium, small and foreign banks, as in the later quarterly notes.
 - **Two financing costs on one axis:** Treasury repo and equity financing, to show a gap opening between related
   markets.
+
+## From the notes of 4 to 28 May 2026
+
+- **Reserves as a share of bank assets against the overnight rate's gap to the administered rate,** with this year's and
+  last year's points in different colours. It shows the demand curve moving without a single formula.
+- **Dealer positions in Treasury futures, in risk terms, over time,** to show the dealers taking over the short side.
+- **A table of the cash balance Treasury needs for one week of outflows against its stated target,** by date.

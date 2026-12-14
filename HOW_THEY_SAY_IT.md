@@ -113,3 +113,14 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   in progress, and the stage not yet resolved, each with its amount. A flow the reader cannot see becomes countable.
 - **Cumulative, not daily.** One note says explicitly that bill supply bites through the sum of weeks and not through
   the settlement days, which shifts where the author expects the pressure to land.
+
+## From the notes of 4 to 28 May 2026
+
+- **A "this week's event" note reads the official's remarks for what they imply.** Several notes quote the direction a
+  Fed official signalled (adjust purchases either way, perhaps restart runoff) and then say what evidence would be needed.
+- **A trade is closed with the reason.** When a position is closed for a profit, the note states the entry, the exit
+  and the single reason it is no longer worth holding.
+- **A puzzle is stated as a comparison with last year.** The same reserve level now and a year ago, with a different
+  result in the overnight rate, carries the argument with no jargon.
+- **A policy mechanism is described as a decision tree:** who asked whom to study what, what it would earn, and what the
+  indirect effect would be. Direct and indirect effects are kept apart.
