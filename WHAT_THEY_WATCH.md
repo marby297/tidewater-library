@@ -94,6 +94,8 @@ Topics, dates and data that others track, each checked against what the site cov
 The dealers treat the leverage rule as the main reason repo has been calm in 2026. The site's pages and engine do not
 mention it (checked 14 Dec 2026). The thread as the notes tell it, in date order:
 
+- **15 Oct 2020:** the leverage ratio was blamed for the repo spikes of September 2019 and March 2020; the dealers saw
+  central clearing as a way to expand dealer room through netting, and as helping only part of the fragility.
 - **Background (20 Feb 2025 note).** The leverage ratio counts all assets without risk weights, so low-risk assets such as
   Treasuries and reserves use as much room as risky ones. A 2018 proposal to fix this was never adopted; the 2020-21
   temporary exemption of Treasuries and reserves expired on 31 Mar 2021. By end-2024 the leverage ratio was already the
