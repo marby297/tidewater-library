@@ -41,5 +41,5 @@ Effort: S = a few hours on data the site already reads; M = a new source and a t
 
 ## How a Tidewater session should use this
 
-Pick one row, read its thread, read the page it would sit on to confirm the gap, rebuild the numbers from the source, write in
+A library session builds none of this: it sends the idea to the Tidewater session. There: pick one row, read its thread, read the page it would sit on to confirm the gap, rebuild the numbers from the source, write in
 the site's voice (`VOICE.md` and the site's own guide) and publish only with the owner's explicit word.

@@ -2,6 +2,8 @@
 
 The owner's calls, with dates, so a later session does not ask again. Newest first. All dated 14 Dec 2026 unless shown.
 
+- **Nothing is done to Tidewater from a library session.** No changes to its repos, environment, site or runner. Anything
+  wanted there is sent as a message to the original Tidewater session, which then makes its own recommendation to the owner.
 - **Guardrail hook added** at the owner's word: `.claude/hooks/guard.py`, wired in `.claude/settings.json`, with a self-test
   beside it. It refuses any send to a branch other than `main`, a forced one, a commit message that names a model, and a
   pull request.

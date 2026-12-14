@@ -13,7 +13,9 @@ the PDFs unless the owner asks; the summaries are the point.
 - No personal names in any file (analysts, officials, the owner). Say "the chair", "the Desk's manager". Public URLs may
   hold a name in the address. Never print the owner's surname.
 - Commit messages carry no model name. No pull requests. Push only to `main` of this repo. Publish nothing anywhere.
-- Do not touch the Tidewater or tidewater-runner repos beyond reading, and start no runner jobs.
+- Do not touch the Tidewater or tidewater-runner repos beyond reading, and start no runner jobs. Change nothing in Tidewater's
+  environment either. Anything wanted in Tidewater goes as a message to the original Tidewater session, which recommends it
+  to the owner; a library session never acts on it.
 - Do not fetch from the bank's site or log in anywhere. The owner uploads the PDFs in chat.
 - Public documents: index entry with the public link and a summary in own words. Ask before downloading. If you fetch:
   read the host's robots file first; one request per address; no retries; an identified reader (the string in
