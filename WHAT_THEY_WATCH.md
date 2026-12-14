@@ -130,3 +130,5 @@ it.
 | Sponsored repo at the primary dealers: size, share cleared, settlement route | 13 Feb 2025 | Yes: the sponsored repo pages and Home dealer columns; the dealers' split between client-to-dealer and dealer-to-client is not shown. | The clearing house's volumes and the Fed's primary dealer statistics | Covered in part |
 | Reserves as a share of bank assets at 15.7% and 12% as the ample threshold | 20 Feb 2025 | No (see the 28 May 2026 row). | The Fed's H.4.1 and H.8 | To consider with the reserves-to-assets row |
 | Hedge fund Treasury positions and repo borrowing against the 2019 peak, from the SEC's quarterly fund statistics | 30 Jan 2025 | No mention of hedge fund leverage found in the site's pages. | The SEC's private fund statistics | To consider with the leverage and futures rows |
+| The fed funds rate's gap to tri-party repo after changes to the reverse repo rate | 23 Jan 2025 | No. | The New York Fed's rates data | Low priority |
+| Bank deposit rates against money fund yields through the cycle | 10 Jan 2025 | No (see the 30 Nov 2026 row). | The Fed's H.8 and bank deposit costs from the Y-9C | To consider |
