@@ -76,3 +76,5 @@ Topics, dates and data that others track, each checked against what the site cov
 | The timing of customs refunds seen through Treasury's financing estimates | 4 May 2026 | No (see the 25 Jun row). | Treasury's financing estimates | Fold into the refund row |
 | Standing repo take-up at quarter-ends and coupon settlements | 1 Apr 2026 | Yes: standing repo use is on the repo market page. | The New York Fed's operation results | Covered |
 | The width of the "ample" range: how little reserves move between abundant and scarce | 1 Apr 2026 | No. | The Fed's H.4.1 and the New York Fed's rates | To consider with the reserves-to-assets row |
+| The FOMC's plan for meetings without a rate decision from 2027 | 30 Oct 2026 | No: the site shows the meeting dates, not the structure. | The Fed's announcement and the 2027 calendar | Check the 2027 calendar when published |
+| Money fund seven-day yields and holdings mix by fund (repo, Treasury, agency) | 1 Nov 2026 | Yes: the site holds the monthly filings by fund. | The funds' own reports and SEC filings | Covered |
