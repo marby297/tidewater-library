@@ -20,6 +20,8 @@ the PDFs unless the owner asks; the summaries are the point.
   Tidewater's `engine/fed.py`); never disguise the reader. A blocked host is a network setting: say so, do not test
   other hosts. The Tidewater environment's allowed hosts can be edited with `update_environment` (needs approval).
 
+- Some early PDFs (Oct and Nov 2020, Jan 2021) carry an internal-restriction label. The owner said on 14 Dec 2026 to keep them.
+
 ## Adding a note (checklist)
 
 1. `python3 -I tools/library.py intake FILE...` shows duplicates, pages, the date and the first lines. Skip duplicates.
