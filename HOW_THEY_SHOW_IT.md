@@ -62,3 +62,21 @@ Which picture carries which point, as ideas for the site's pages. Described, nev
 - **A table of how each way of clearing works,** repeated in two notes, showing it is the reference piece in the set.
 - **A diagram of the size of the repo market by way of clearing,** cleared, tri-party and uncleared bilateral, split
   by collateral type.
+
+## From the notes of 14 Jul to 16 Sep 2026
+
+- **Who bought what, by investor group and asset class,** in one table for the latest quarter beside the quarter
+  before. The groups are listed down the side and the assets across the top, with a total at each end.
+- **Banks' balance sheets by group of bank and by item,** quarter on quarter and year on year, with the top four,
+  other large banks, medium, small and foreign banks each their own line.
+- **Net bill supply with the Fed's share taken off,** shown as a pair: supply to the market and supply to private
+  holders. The gap is the Fed's purchases.
+- **Treasury's cash balance with a minimum-required path beneath it,** so a reader can see when the balance comes
+  close to the floor.
+- **A reserve demand curve with this year's points marked,** showing that soft funding has come at lower reserves than
+  last year.
+- **Futures positions measured two ways,** the number of contracts and the risk they carry, on adjacent charts.
+- **A bar chart of sponsored repo volume with the year's low marked** and SOFR volume beside it.
+- **A deck opens on a one-page outlook:** rates table, a quoted line from the economists, and a few headline bullets.
+- **A timeline of rules with their dates** (the new capital rules, the GSIB proposal, the clearing mandate) to place
+  each event against the funding calendar.

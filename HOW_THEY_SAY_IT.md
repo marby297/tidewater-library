@@ -78,3 +78,21 @@ Taken from titles, opening lines and the site's summaries only; the full texts w
   reason for closing in one short paragraph.
 - **A date and a number for each pressure.** "This week" statements say how many billions settle on which days, so a
   reader can tell the size of the pressure without a chart.
+
+## From the notes of 14 Jul to 16 Sep 2026
+
+- **A trade idea with its entry level, and a correction notice when it is wrong.** One note carries a bold notice at the
+  top saying it replaces an earlier version that named the wrong contract. The fix is stated plainly and early.
+- **The trigger for a view is named by date.** The case for autumn pressure rests on three dated items: cumulative bill
+  supply, the end-October cash balance and banks' year-end behaviour. The reader can check each one off as it arrives.
+- **A counterfactual with a number.** If no cuts were made the August supply would be about this much against the
+  forecast of that much. It gives the reader the size of the choice.
+- **A "why not the other way" section.** A note on buybacks answers the argument that the cash could come from a lower
+  balance and shows the reserves cancel it out. Arguments are answered by following the money one step further.
+- **Reading the officials' wording closely.** The refunding notes track a one-word change in guidance and say what it
+  does and does not allow. The recap's Reading row could point out such wording changes.
+- **A table of the baseline rates every quarter ahead,** with one line of the economists' call above it, in a deck's
+  opening page. A reader gets the outlook before any argument.
+- **A deck states its reasons as short bullets, three to a slide,** and repeats the heading when the point continues.
+- **A broad thematic report starts with a framework of three buckets and a headline size,** then narrows to the part
+  that matters to the audience.

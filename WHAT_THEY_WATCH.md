@@ -49,3 +49,13 @@ Topics, dates and data that others track, each checked against what the site cov
 | Treasury buybacks, liquidity and cash management, and their maximum sizes | 4 Nov 2026 | Yes in part: buyback schedules are on the pages. | Treasury's buyback schedule | Covered |
 | The 7-year note moving to quarterly new issues from March 2027 | 4 Nov 2026 | No. | Treasury's refunding statement | Low priority; it matters for the auction calendar |
 | Foreign demand for Treasuries and bills, from the TIC data | 19 Oct 2026 | No. | Treasury's TIC release | Outside the repo scope; low priority |
+| A Treasury facility to invest spare cash in repo: design, size and start | 23 Jul 2026 | No (the 9 Nov row notes the proposal). Expected to start by the May 2027 refunding, with small caps at first. | Treasury's refunding documents and advisory committee papers | Watch the Reading row |
+| The size of the long-end buyback and what it does to bill supply and leverage demand | 26 Aug 2026 | Partly: buyback schedules are on the pages; the effect on supply is not told. | Treasury's buyback schedule and announcements | To consider |
+| Treasury's cash target at the end of October and December | 5 Aug 2026 | Partly (see 3 Dec row): the end-of-month balance is shown. | Treasury's financing estimates | Covered in part |
+| Sponsored repo activity against SOFR volume as a sign of hedge fund demand | 3 Sep 2026 | Yes: the sponsored repo pages. | The clearing house's published volumes and the New York Fed | Covered |
+| The Fed's foreign repo pool: balance and the rate it offers | 9 Sep 2026 | No mention found. | H.4.1 and the New York Fed | To consider |
+| Canadian banks' October year-end as a funding date | 30 Jul 2026 | No. | The banks' reporting calendar | Low priority |
+| The cost to the Fed of paying interest on reserves | 14 Jul 2026 | No. | The Fed's annual financial statements | Low priority; a political theme |
+| Flow of funds: who is buying Treasuries, bills and agencies | 16 Sep 2026 | No. | The Fed's Z.1 release | Outside the repo scope; to consider |
+| Banks' securities holdings, repo and deposits by quarter | 10 Sep 2026 | No. | The banks' Y-9C filings | To consider with the leverage row |
+| Tokenised repo collateral platforms and tokenised money funds | 20 Jul 2026 | No. | The platform's public statistics | Low priority; read the public pages first |
