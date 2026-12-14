@@ -125,3 +125,5 @@ it.
 | The Home Loan Banks' deposit accounts and fed funds volumes | 13 Mar 2025 | No. | The FHLBs' financial reports; the New York Fed's fed funds data | Low priority |
 | Earlier debt-limit episodes (2021, 2025) as seen by the dealers | 18 Mar 2025 | Built on the Tidewater branch (the debt-limit note holds both episodes). | Treasury's statement | Covered on the branch |
 | How fast the Fed shortens its Treasury portfolio towards the maturity mix of outstanding debt | 27 Feb 2025 | Partly (see the 10 Feb 2026 row): purchases are shown, the portfolio's maturity is not. | The Fed's H.4.1 and its portfolio data | To consider |
+| Sponsored repo at the primary dealers: size, share cleared, settlement route | 13 Feb 2025 | Yes: the sponsored repo pages and Home dealer columns; the dealers' split between client-to-dealer and dealer-to-client is not shown. | The clearing house's volumes and the Fed's primary dealer statistics | Covered in part |
+| Reserves as a share of bank assets at 15.7% and 12% as the ample threshold | 20 Feb 2025 | No (see the 28 May 2026 row). | The Fed's H.4.1 and H.8 | To consider with the reserves-to-assets row |
