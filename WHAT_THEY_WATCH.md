@@ -258,3 +258,33 @@ by Oct 2026 they were end-2026 and 30 Jun 2027)
 - Commercial paper: up to 270 days, mostly under three months, issued mostly by financial firms, held by prime and
   private liquidity funds. Liquidity rules: the 30-day liquidity coverage ratio, the stable funding ratio, three levels of
   liquid assets with caps on the lower two.
+
+### The 6 Oct 2026 clearing primer, read in full on 14 Dec 2026
+
+The primer's first half (the mandate, why clearing, the access models) is summarised above and in the index. The rest
+is the list of what was still open on 6 Oct 2026. It is the best guide to which clearing news will matter before the
+repo deadline of 30 Jun 2027, and the later notes show how three of the four issues were settled.
+
+- **Scope outside the U.S. and between affiliates.** As written, the rule catches any Treasury repo where one side is a
+  direct member, including a foreign bank's London or Singapore branch dealing with a local client. The affiliate
+  exemption was narrow. Industry bodies asked for relief and the SEC was weighing one order for both. The dealers
+  expected relief for the overseas arms of U.S. and foreign banks, perhaps with limits. (Settled in part: the 30 Oct
+  2026 relief for certain non-U.S. repo and wider inter-affiliate exemption, in the 30 Nov outlook note.)
+- **Accounting for agent clearing.** If a dealer had to book a client's cleared repo as its own, it would use up leverage
+  room. Under U.S. accounting an industry group's legal opinions say the client's repo stays off the dealer's balance
+  sheet once the clearing house is the counterparty; there is no such clarity yet for banks reporting under the
+  international standard, which may limit how much of the agent model they offer. Still open.
+- **Capital for cross-margined positions.** The clearing house and the futures exchange credit offsets, but bank capital
+  rules treat the repo and the futures separately, so the client's margin saving can come back as a capital cost for the
+  clearing bank. The March 2026 Basel re-proposal gave partial credit scaled by the ratio of the two maturities, which
+  does little for overnight repo against longer futures; industry wanted credit sized to the actual hedge. Rule
+  expected by the end of 2026. Still open.
+- **Customer-protection margin.** Margin a dealer posts for a client can raise its customer reserve. The SEC's relief
+  applies only to margin posted gross, client by client, in segregated accounts; netting across clients (cheaper in
+  margin) loses the relief. The industry asked in June for relief for net margin and the SEC was considering it.
+  (Settled: 4 Nov 2026 relief for qualifying net margin, per the 30 Nov outlook note.)
+- **Readiness.** In the latest industry survey, 72% of firms said they still needed clarity on key rules; the hardest
+  items were regulatory clarity and contract negotiation (about 45% each calling them very challenging), then extra margin
+  costs and mapping client flows. The SEC said it did not intend to extend the deadlines.
+- **What to watch in 2027:** the final Basel treatment of cross-margining; how fast money funds move to collateral in
+  lieu and later to agent clearing; the share of repo cleared by June; and whether the SEC grants any extension.
